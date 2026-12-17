@@ -1,0 +1,44 @@
+{
+  "status": "infrastructure_checks_passed",
+  "manifest_sha256": "0234ac28c1b267fef098194a26e8823baee26f2fbc48feb7ddd2604994d4bc7f",
+  "initial_sha256": "8b0a0568464271c3c1d15209e057b178e86aa175261b8ca062924459c09f52f3",
+  "config_sha256": "13b0964eb3744abc17fac3c7204c47b606f7b7151ddf6f89313a398e393be913",
+  "model": {
+    "native_input_size": [
+      3,
+      224,
+      224
+    ],
+    "native_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "native_std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "native_interpolation": "bicubic",
+    "native_crop_pct": 0.9,
+    "project_resize": "direct_square_no_crop",
+    "model": "deit_tiny_patch16_224.fb_in1k",
+    "parameters": 5532715,
+    "output_shape": [
+      1,
+      43
+    ]
+  },
+  "unit_test_returncode": 0,
+  "modules": {
+    "src/experiment_state.py": "fb7f9f91b87eb6de0ab3a69f3dc9c05bfb24ab3c00b5c8ec5f5b11ec68c848f9",
+    "src/experiment_logger.py": "96d597fb7b13ecd3231f5e81a2dd180a65df4caafb8e6433d7d95f87eb8fd059",
+    "src/model_factory.py": "990482bf7fb1fb2ec83536fa70f66efe2499d0f3f244a6d93e2a5876d1a52a69",
+    "src/evaluation.py": "39191c63e7a2d4b2a08126b8315703789a3626acb1b2994163e3c4179c250584",
+    "src/experiment_runner.py": "b0f280bd69ec2ad9a3d83f2b74a42bb58157c15cca477f7c1d5a79be495c0f01",
+    "tests/test_experiment_infrastructure.py": "600c65822bb45c42bd9798059ce0c6af2e65b90bc254e1029c1850fe0b595646"
+  },
+  "official_test_evaluated": false,
+  "training_performed": false,
+  "full_runner_integrated": false
+}

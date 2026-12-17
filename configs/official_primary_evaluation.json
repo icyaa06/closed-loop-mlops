@@ -1,0 +1,102 @@
+{
+  "schema": 4,
+  "manifest_sha256": "0234ac28c1b267fef098194a26e8823baee26f2fbc48feb7ddd2604994d4bc7f",
+  "evaluation_seed": 2027,
+  "versions": {
+    "python": "3.12.8",
+    "torch": "2.5.1+cu121",
+    "timm": "1.0.31",
+    "numpy": "2.5.4",
+    "pandas": "3.1.2",
+    "pillow": "13.0.0",
+    "sklearn": "1.9.1",
+    "device": "NVIDIA GeForce RTX 4050 Laptop GPU"
+  },
+  "precision": "FP16 deterministic CUDA math attention, TF32 disabled",
+  "primary_endpoints": [
+    "Terminal clean accuracy change from the corresponding initial classifier",
+    "Terminal current-condition accuracy and gain versus the matched frozen-model baseline"
+  ],
+  "limitations": [
+    "Held-out corruption types seen in prior calibration but excluded from adaptation",
+    "Fixed held-out severity3 only; no severity-response curves or broad severity-average claim",
+    "Twelve-window development design, not long-horizon proof",
+    "Sensitivity/stress retained as development, not used to choose primary method after test",
+    "Only initial and terminal states are independently tested. Longitudinal worst-case and twelve-window-average official-test endpoints are not estimated.",
+    "Development origins include both GTX1650 and RTX4050; all official inference uses the single declared RTX4050 backend. Raw development timing is not hardware-matched.",
+    "The authenticated local13 GTX handoff retains source-bound equivalence proofs and execution events, but omits ephemeral development input/prediction cache packets. Those omitted packets cannot be reaudited; no other GPU development cache substitutes for them. Official predictions are independent of development caches; matching completed official predictions from the stopped RTX4050 evaluation may be reused with source-bound checks and explicit provenance.",
+    "A parallel execution started the original full Stage17 official evaluation before this reduced checkout was launched. The terminal-only scope is a user-requested budget amendment, not an untouched original test preregistration. No accuracy results were reviewed to choose this amendment."
+  ],
+  "scope_revision": {
+    "name": "terminal_snapshots_with_four_held_out_types_v1",
+    "user_authorized_date": "2026-12-17",
+    "selection_before_official_test": false,
+    "selection_before_this_checkout_official_evaluation": true,
+    "reason": "User explicitly requested reducing repeated image passes, then selected retaining all four held-out types. A parallel original full evaluation was discovered already running; this is a budget amendment after that external evaluation began, without using its accuracy results for scope selection.",
+    "original_logical_observations": 19680,
+    "total_logical_observations": 3360,
+    "primary_logical_observations": 1440,
+    "secondary_logical_observations": 1920,
+    "unique_prediction_cases": 871,
+    "selected_batches": [
+      0,
+      12
+    ],
+    "full_test_images_per_case": 12630,
+    "held_out_types": [
+      "fog",
+      "frost",
+      "contrast",
+      "pixelation"
+    ],
+    "held_out_severity": 3,
+    "not_measured": [
+      "Intermediate deployed checkpoints 1-11",
+      "Worst clean degradation across all twelve windows",
+      "Mean current-condition accuracy across all visual-positive windows",
+      "Held-out severity-response curves"
+    ],
+    "secondary_status": "Stopped for resource budget; excluded from primary conclusions"
+  },
+  "full_cases": [
+    {
+      "corruption": "clean",
+      "severity": 0,
+      "mix_high_fraction": null
+    },
+    {
+      "corruption": "blur",
+      "severity": 2,
+      "mix_high_fraction": null
+    },
+    {
+      "corruption": "blur",
+      "severity": 2,
+      "mix_high_fraction": 1.0
+    },
+    {
+      "corruption": "fog",
+      "severity": 3,
+      "mix_high_fraction": null
+    },
+    {
+      "corruption": "frost",
+      "severity": 3,
+      "mix_high_fraction": null
+    },
+    {
+      "corruption": "contrast",
+      "severity": 3,
+      "mix_high_fraction": null
+    },
+    {
+      "corruption": "pixelation",
+      "severity": 3,
+      "mix_high_fraction": null
+    }
+  ],
+  "original_protocol_sha256": "655f88bd48c6f6a52b004e6de2ab1c773c2e29fed20f444fcb42768a41a9ce50",
+  "completed_primary_observations": 1440,
+  "completed_primary_prediction_cases": 279,
+  "optional_secondary_complete": false
+}

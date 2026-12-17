@@ -1,0 +1,8 @@
+{
+  "original_protocol_sha256": "504a658cf82944975bd196e708e7c8795231a187b4b9042acdeaadc2966aa1f2",
+  "cache_source_sha256": "8976d7fe74a06a40c35557b26adcef24cee28ab3a26dc6cb5b1758a649ce1974",
+  "original_gate_sha256": "541110cfacb9cb83ce51c4d9c01688c8fec75549fa58779573954c13632cbbff",
+  "population_and_criteria_unchanged": true,
+  "identity_rule": "exact model tensor bytes, complete gate rows, preprocessing, fixed bank/seed, source and backend",
+  "timing_scope": "Outer journal stages record actual time; metrics.validation_seconds may originate from an earlier identical evaluation; cache is not standalone latency"
+}

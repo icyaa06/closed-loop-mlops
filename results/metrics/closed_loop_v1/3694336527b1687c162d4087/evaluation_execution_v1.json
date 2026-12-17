@@ -1,0 +1,11 @@
+{
+  "original_protocol_sha256": "3694336527b1687c162d4087671b6cb01807cf35202555cbb4249b8efe1ae51e",
+  "helper": "evaluation_execution_v1.py",
+  "helper_sha256": "ac1bf8ad360799805a4002140dc62e2be4f0696423af35fc5acc62b3ad8b9e27",
+  "original_evaluator_sha256": "86c6ffe8ac249e6271b068c9c2e75130eee7da62c1ff68224cd9aca252c41d0e",
+  "tensor_helper_sha256": "44f09b7342c3217d5fa0ca73db7c3a21b7a19de2c51f97fda7bb5252ecd76664",
+  "population_and_criteria_unchanged": true,
+  "input_dtype": "float32",
+  "training_changed": false,
+  "scope": "Exact original batches and FP32 tensors. First input reuse per role/preprocessing/backend compared with complete original evaluation. Only initial_val predictions memoized across runs; gate decisions remain in original engine. validation_seconds on reused metrics is historical; events record actual request time. Not standalone end-to-end latency."
+}

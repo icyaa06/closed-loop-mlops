@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "official_test_authorized": false,
+  "parent_protocol_sha256": "01ebb4b8be11892fbe2eb1dca9991f552cf6a6046411682a4750fd0ca6c01910",
+  "design_sha256": "1861358d1a8121e60fc4a6dd323353377c3e385794b0c84843439267ff53a0ac",
+  "state_path": "results/metrics/mmd_calibration_v1/1861358d1a8121e60fc4a6dd/detector_state.json",
+  "state_sha256": "890cd29dd7d37ef40ed390ec18f908d1e495917c913203f02d951aabd3614ed2",
+  "reference_path": "results/metrics/mmd_calibration_v1/1861358d1a8121e60fc4a6dd/reference.npz",
+  "reference_sha256": "595d5215689f2b5de15e596f73020e08078f1624a9a4abc190a6666533cbce95"
+}

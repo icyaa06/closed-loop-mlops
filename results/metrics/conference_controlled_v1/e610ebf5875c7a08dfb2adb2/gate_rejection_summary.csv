@@ -1,0 +1,3 @@
+strategy,attempts,accepted,gate_clean_accuracy_failed,gate_clean_macro_f1_failed,gate_shifted_accuracy_gain_failed,run_id,initial_training_seed,stream_seed,scenario,reused_nb09,tuning_exposed
+initial_reference_gate,12,2,0,1,9,e610ebf5875c7a08dfb2adb2,7,27,recurring,False,False
+local_gate,12,2,0,2,9,e610ebf5875c7a08dfb2adb2,7,27,recurring,False,False

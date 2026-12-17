@@ -1,0 +1,21 @@
+{
+  "status": "calibration_and_policy_checks_complete",
+  "run_key": "b2c8d7ae914d8679",
+  "conditions": 36,
+  "images_per_condition": 1680,
+  "calibration_clean": {
+    "accuracy": 0.925,
+    "macro_f1": 0.9008543408611523,
+    "balanced_accuracy": 0.913953488372093,
+    "loss": 0.33683049104043417
+  },
+  "validation_seconds": 428.6013026999426,
+  "recommendation_available": true,
+  "unit_tests_returncode": 0,
+  "official_test_evaluated": false,
+  "training_performed": false,
+  "gate_comparison_performed": false,
+  "manifest_sha256": "0234ac28c1b267fef098194a26e8823baee26f2fbc48feb7ddd2604994d4bc7f",
+  "initial_sha256": "8b0a0568464271c3c1d15209e057b178e86aa175261b8ca062924459c09f52f3",
+  "proposal_sha256": "0b1d9fca877c3933a2fa37074f43dfd31986e2e069f5b36a9724051e45a353fe"
+}

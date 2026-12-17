@@ -1,0 +1,31 @@
+{
+  "artifacts": {
+    "configs/drift_pilot.json": "c17870e998bd9b4837f2bf56133bd01cd8d88cb580d7507e4b1eedd1b48ac9d7",
+    "data/splits/drift_pilot/schedules_seed17.json": "41166fad230d8d978f3609fd5fe52fb9b07516a98fd15152aae1b3c1fa8f2ceb",
+    "data/splits/drift_pilot/schedules_seed27.json": "41166fad230d8d978f3609fd5fe52fb9b07516a98fd15152aae1b3c1fa8f2ceb",
+    "data/splits/drift_pilot/schedules_seed7.json": "41166fad230d8d978f3609fd5fe52fb9b07516a98fd15152aae1b3c1fa8f2ceb",
+    "data/splits/drift_pilot/windows_seed17.csv": "a37d9a8e9189ff039edbe0ccc05ed306e330deec3520231defd63ca8bf7dcbd3",
+    "data/splits/drift_pilot/windows_seed27.csv": "1725b7cfb8e170e58a583af28306ec015d7aabaf8bb0b25a14aafc7d88ee40c0",
+    "data/splits/drift_pilot/windows_seed7.csv": "119acc7a8cf00fe71b7d6dff6ab1d72a427ac38c422f1b0393170d95b7db754c",
+    "results/metrics/drift_design/window_class_counts.csv": "1cca08e789979b17277ab975a33db3cb7c30ef36d1c6fb72d8aaea78c888f993",
+    "results/metrics/drift_design/window_summary.csv": "28182f004ec27e6692f02dff7e6593b25847cbfc701a1406a83ad066e3d09db4",
+    "src/corruptions.py": "9c702d7d7f91945c12a730eeffff73a47f6b902bdeaad53f13dd3d3605459612",
+    "src/drift_scenarios.py": "70b91b6528c486cc742adb3ed885b26b6583a9f3fe61da655d95d2cd4b84ba3b",
+    "tests/test_visual_drift.py": "c7a9f5c054602490310e431f574749a6eccbfe3ef942118d80ffdc030d98ac55"
+  },
+  "groups_per_seed": 217,
+  "images_per_seed": 6510,
+  "manifest_sha256": "0234ac28c1b267fef098194a26e8823baee26f2fbc48feb7ddd2604994d4bc7f",
+  "official_test_evaluated": false,
+  "protocol_frozen": false,
+  "real_signs_smoke_passed": true,
+  "seed_list": [
+    7,
+    17,
+    27
+  ],
+  "status": "development_checks_passed",
+  "training_performed": false,
+  "unit_tests_passed": true,
+  "windows_per_seed": 12
+}

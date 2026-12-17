@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "helper": "amp_recovery_remote48_v1.py",
+  "helper_sha256": "4e76fe41fb2dafd12786be6c90c987fe75e80701f423328b4dfff900080500df",
+  "original_trainer_sha256": "4f864aeb0e00eed5b578032aa106a183d2abb5574e9f5c98e652ae238cec4158",
+  "scientific_sources_modified": false,
+  "epochs_unchanged": true,
+  "batch_size_unchanged": true,
+  "data_order_unchanged": true,
+  "amp_dtype": "float16",
+  "initial_scale": 1024,
+  "normal_path": "original fit_candidate unchanged",
+  "recovery": "Discard rejected candidate, restore parent and RNG, repeat all original batches; restore BN/other buffers and RNG before replay of overflowing batch after native GradScaler backoff.",
+  "skipped_optimizer_steps_allowed": 0,
+  "max_retries_per_batch": 16,
+  "cudnn_disabled": false
+}

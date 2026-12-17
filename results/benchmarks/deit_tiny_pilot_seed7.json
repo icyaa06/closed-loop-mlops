@@ -1,0 +1,15 @@
+{
+  "model": "deit_tiny_patch16_224.fb_in1k",
+  "seed": 7,
+  "batch_size": 16,
+  "steps": 30,
+  "images": 480,
+  "seconds": 4.536652399998275,
+  "images_per_second": 105.80488820350939,
+  "estimated_train_epoch_seconds": 121.92253324995363,
+  "peak_allocated_vram_mib": 374.55224609375,
+  "peak_reserved_vram_mib": 426.0,
+  "observed_process_ram_mib": 1237.8203125,
+  "parameters": 5532715,
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU"
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "stage": "00",
+    "notebook": "notebooks/00_project_setup.ipynb",
+    "record": "read-only current-dataset setup summary",
+    "original_code_cells": 3,
+    "recorded_executed_cells": 3,
+    "completion_scope": "Current GTSRB setup and manifest checks complete"
+  },
+  {
+    "stage": "01",
+    "notebook": "notebooks/01_gtsrb_dataset_analysis.ipynb",
+    "record": "historical recorded execution",
+    "original_code_cells": 8,
+    "recorded_executed_cells": 8,
+    "completion_scope": "complete development stage"
+  },
+  {
+    "stage": "02",
+    "notebook": "notebooks/02_initial_training_v2.ipynb",
+    "record": "historical recorded execution",
+    "original_code_cells": 8,
+    "recorded_executed_cells": 8,
+    "completion_scope": "complete development stage"
+  },
+  {
+    "stage": "03",
+    "notebook": "notebooks/03_retraining_and_model_registry_fixed.ipynb",
+    "record": "historical recorded execution",
+    "original_code_cells": 8,
+    "recorded_executed_cells": 8,
+    "completion_scope": "complete development stage"
+  },
+  {
+    "stage": "04",
+    "notebook": "notebooks/04_experiment_infrastructure.ipynb",
+    "record": "historical recorded execution",
+    "original_code_cells": 6,
+    "recorded_executed_cells": 6,
+    "completion_scope": "complete development stage"
+  },
+  {
+    "stage": "05",
+    "notebook": "notebooks/05_corruptions_and_drift_scenarios.ipynb",
+    "record": "historical recorded execution",
+    "original_code_cells": 7,
+    "recorded_executed_cells": 7,
+    "completion_scope": "complete development stage"
+  },
+  {
+    "stage": "06",
+    "notebook": "notebooks/06_corruption_calibration_and_validation_gates.ipynb",
+    "record": "historical recorded execution",
+    "original_code_cells": 7,
+    "recorded_executed_cells": 7,
+    "completion_scope": "complete development stage"
+  },
+  {
+    "stage": "07",
+    "notebook": "notebooks/07_controlled_gate_experiment.ipynb",
+    "record": "historical recorded execution",
+    "original_code_cells": 6,
+    "recorded_executed_cells": 6,
+    "completion_scope": "complete development stage"
+  },
+  {
+    "stage": "08",
+    "notebook": "notebooks/08_retraining_sensitivity_analysis.ipynb",
+    "record": "historical recorded execution",
+    "original_code_cells": 6,
+    "recorded_executed_cells": 6,
+    "completion_scope": "complete development stage"
+  },
+  {
+    "stage": "09",
+    "notebook": "notebooks/09_controlled_gate_experiment_v2.ipynb",
+    "record": "historical recorded execution",
+    "original_code_cells": 6,
+    "recorded_executed_cells": 6,
+    "completion_scope": "complete development stage"
+  },
+  {
+    "stage": "10",
+    "notebook": "notebooks/10_protocol_freeze_and_multiseed_experiments.ipynb",
+    "record": "historical recorded execution",
+    "original_code_cells": 9,
+    "recorded_executed_cells": 9,
+    "completion_scope": "complete development stage"
+  },
+  {
+    "stage": "11",
+    "notebook": "notebooks/11_feature_extraction_and_mmd_detection.ipynb",
+    "record": "historical recorded execution",
+    "original_code_cells": 9,
+    "recorded_executed_cells": 9,
+    "completion_scope": "complete development stage"
+  },
+  {
+    "stage": "12",
+    "notebook": "notebooks/12_drift_detection_evaluation.ipynb",
+    "record": "historical recorded execution",
+    "original_code_cells": 9,
+    "recorded_executed_cells": 9,
+    "completion_scope": "complete development stage"
+  },
+  {
+    "stage": "12b",
+    "notebook": "notebooks/12b_mmd_detector_robustness.ipynb",
+    "record": "historical recorded execution",
+    "original_code_cells": 11,
+    "recorded_executed_cells": 11,
+    "completion_scope": "complete development stage"
+  },
+  {
+    "stage": "13",
+    "notebook": "notebooks/13_full_closed_loop_integration.ipynb",
+    "record": "historical recorded execution",
+    "original_code_cells": 4,
+    "recorded_executed_cells": 4,
+    "completion_scope": "complete development stage"
+  },
+  {
+    "stage": "14",
+    "notebook": "notebooks/14_multiscenario_closed_loop.ipynb",
+    "record": "historical recorded execution",
+    "original_code_cells": 4,
+    "recorded_executed_cells": 4,
+    "completion_scope": "complete development stage"
+  },
+  {
+    "stage": "15a",
+    "notebook": "notebooks/15a_independent_initial_seeds.ipynb",
+    "record": "historical recorded execution",
+    "original_code_cells": 3,
+    "recorded_executed_cells": 3,
+    "completion_scope": "complete development stage"
+  },
+  {
+    "stage": "15b",
+    "notebook": "notebooks/15b_architecture_initial_models.ipynb",
+    "record": "historical recorded execution",
+    "original_code_cells": 4,
+    "recorded_executed_cells": 4,
+    "completion_scope": "complete development stage"
+  },
+  {
+    "stage": "15c",
+    "notebook": "notebooks/15c_paired_architecture_comparisons.ipynb",
+    "record": "historical recorded execution",
+    "original_code_cells": 1,
+    "recorded_executed_cells": 1,
+    "completion_scope": "complete development stage"
+  },
+  {
+    "stage": "16",
+    "notebook": "notebooks/16_robustness_and_sensitivity.ipynb",
+    "record": "historical recorded execution",
+    "original_code_cells": 6,
+    "recorded_executed_cells": 6,
+    "completion_scope": "complete development stage"
+  },
+  {
+    "stage": "16b",
+    "notebook": "notebooks/16b_interaction_diagnostic.ipynb",
+    "record": "historical recorded execution",
+    "original_code_cells": 3,
+    "recorded_executed_cells": 3,
+    "completion_scope": "complete development stage"
+  },
+  {
+    "stage": "17",
+    "notebook": "notebooks/17_independent_evaluation_results.ipynb",
+    "record": "read-only result presentation",
+    "completion_scope": "Completed primary subset; optional held-out evaluation stopped"
+  },
+  {
+    "stage": "18",
+    "notebook": "notebooks/18_research_results.ipynb",
+    "record": "read-only result presentation",
+    "completion_scope": "Completed terminal analysis and descriptive mechanism extension"
+  }
+]

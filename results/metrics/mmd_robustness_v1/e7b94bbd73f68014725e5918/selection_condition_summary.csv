@@ -1,0 +1,16 @@
+method,condition,alarm_rate
+hybrid_mmd,blur1,0.89
+hybrid_mmd,blur2,1.0
+hybrid_mmd,brightness3,1.0
+hybrid_mmd,clean,0.03
+hybrid_mmd,noise2,1.0
+residual_mmd,blur1,0.05
+residual_mmd,blur2,0.34
+residual_mmd,brightness3,0.33
+residual_mmd,clean,0.06
+residual_mmd,noise2,0.91
+visual_mmd,blur1,0.93
+visual_mmd,blur2,1.0
+visual_mmd,brightness3,1.0
+visual_mmd,clean,0.02
+visual_mmd,noise2,1.0

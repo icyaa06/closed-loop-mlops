@@ -1,0 +1,51 @@
+{
+  "status": "complete_posthoc_addon",
+  "created_utc": "2026-12-17T08:12:08.922383+00:00",
+  "training_performed": false,
+  "model_inference_performed": false,
+  "official_primary_runs": 120,
+  "official_unique_prediction_cases": 279,
+  "prediction_domain_rows": 960,
+  "per_class_rows": 41280,
+  "primary15_paired_decisions": 996,
+  "shared_parent_and_candidate_pairs": 989,
+  "reasons": {
+    "both_fail_common_gain_requirement": 968,
+    "both_pass_all_requirements": 12,
+    "common_gain_rejection_masks_clean_anchor_difference": 15,
+    "different_deployment_decisions": 1
+  },
+  "anchor_difference_opportunities": 1,
+  "original_threshold_shared_pair_decisions": {
+    "clean_accuracy_tolerance": 0.01,
+    "macro_f1_tolerance": 0.01,
+    "min_bank_gain": 0.01,
+    "paired_observed_candidates": 989.0,
+    "local_accepts": 12.0,
+    "initial_reference_accepts": 13.0,
+    "different_decisions": 1.0,
+    "ir_accepts_local_rejects": 1.0,
+    "local_accepts_ir_rejects": 0.0,
+    "common_gain_passes": 13.0
+  },
+  "threshold_grid_cells": 30,
+  "thresholds_selected": false,
+  "primary_protocol_unchanged": true,
+  "held_out_generalization_claimed": false,
+  "validation": [
+    "All used prediction CSV SHA256, packet identities and paired image IDs checked",
+    "Accuracy change exactly equals positive minus negative flips",
+    "Frozen model has zero flips",
+    "Every observed gate decision recomputed with original decide_gate",
+    "Vectorized original-threshold decisions match recorded decisions on shared candidates"
+  ],
+  "limitations": [
+    "Post-hoc descriptive extension",
+    "Threshold grid conditions on observed histories, not counterfactual trajectories",
+    "Same accuracy can hide negative flips; this known metric is not a novel method",
+    "Only terminal official checkpoints available",
+    "Three coupled initial/stream seed replicates per primary condition",
+    "No generalization proof beyond fixed gate bank",
+    "No claim of method equivalence or superiority"
+  ]
+}

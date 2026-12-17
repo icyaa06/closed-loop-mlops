@@ -1,0 +1,299 @@
+{
+  "status": "complete",
+  "official_test_evaluated": false,
+  "training_or_thresholds_changed_by_analysis": false,
+  "stress": {
+    "lr": 0.0001,
+    "lr_multiplier_vs_primary": 10,
+    "epochs": 2,
+    "runs": [
+      {
+        "case": "stress_lr1e4",
+        "seed": 7,
+        "run_id": "15f596b2efc08ce63cc7b420",
+        "lr": 0.0001,
+        "identical_deployed_sequence": true,
+        "first_different_decision": null,
+        "local_accepts": 0,
+        "ir_accepts": 0,
+        "anchor_difference_opportunities": 0,
+        "reasons": {
+          "both_fail_common_gain_requirement": 12
+        }
+      },
+      {
+        "case": "stress_lr1e4",
+        "seed": 17,
+        "run_id": "729bf6b86f3c89cb0d760558",
+        "lr": 0.0001,
+        "identical_deployed_sequence": true,
+        "first_different_decision": null,
+        "local_accepts": 0,
+        "ir_accepts": 0,
+        "anchor_difference_opportunities": 0,
+        "reasons": {
+          "both_fail_common_gain_requirement": 12
+        }
+      },
+      {
+        "case": "stress_lr1e4",
+        "seed": 27,
+        "run_id": "8d5201ab2a854f94b58559bf",
+        "lr": 0.0001,
+        "identical_deployed_sequence": true,
+        "first_different_decision": null,
+        "local_accepts": 0,
+        "ir_accepts": 0,
+        "anchor_difference_opportunities": 0,
+        "reasons": {
+          "both_fail_common_gain_requirement": 12
+        }
+      }
+    ],
+    "any_deployment_difference": false
+  },
+  "interpretation": "Inspect per-case actual parent/candidate identities and signed threshold margins. Equal trajectories with no anchor-difference opportunity do not establish method equivalence. More aggressive updates can be rejected by both gates; do not select a favorable setting post hoc.",
+  "no_difference_next_step": "Report the observed binding requirements, accepted-update counts, anchor movement and available disagreement opportunities; retain the predefined sensitivity results and all negative outcomes. Twelve windows do not test long-horizon retention.",
+  "runs": [
+    {
+      "case": "stress_lr1e4",
+      "seed": 7,
+      "run_id": "15f596b2efc08ce63cc7b420",
+      "lr": 0.0001,
+      "identical_deployed_sequence": true,
+      "first_different_decision": null,
+      "local_accepts": 0,
+      "ir_accepts": 0,
+      "anchor_difference_opportunities": 0,
+      "reasons": {
+        "both_fail_common_gain_requirement": 12
+      }
+    },
+    {
+      "case": "stress_lr1e4",
+      "seed": 17,
+      "run_id": "729bf6b86f3c89cb0d760558",
+      "lr": 0.0001,
+      "identical_deployed_sequence": true,
+      "first_different_decision": null,
+      "local_accepts": 0,
+      "ir_accepts": 0,
+      "anchor_difference_opportunities": 0,
+      "reasons": {
+        "both_fail_common_gain_requirement": 12
+      }
+    },
+    {
+      "case": "stress_lr1e4",
+      "seed": 27,
+      "run_id": "8d5201ab2a854f94b58559bf",
+      "lr": 0.0001,
+      "identical_deployed_sequence": true,
+      "first_different_decision": null,
+      "local_accepts": 0,
+      "ir_accepts": 0,
+      "anchor_difference_opportunities": 0,
+      "reasons": {
+        "both_fail_common_gain_requirement": 12
+      }
+    },
+    {
+      "case": "baseline_scheduled",
+      "seed": 7,
+      "run_id": "fe7e6516620d8ca3fa976bb7",
+      "lr": 1e-05,
+      "identical_deployed_sequence": true,
+      "first_different_decision": null,
+      "local_accepts": 1,
+      "ir_accepts": 1,
+      "anchor_difference_opportunities": 0,
+      "reasons": {
+        "both_fail_common_gain_requirement": 11,
+        "both_pass_all_requirements": 1
+      }
+    },
+    {
+      "case": "baseline_scheduled",
+      "seed": 17,
+      "run_id": "54f45b118c117290ba525191",
+      "lr": 1e-05,
+      "identical_deployed_sequence": true,
+      "first_different_decision": null,
+      "local_accepts": 1,
+      "ir_accepts": 1,
+      "anchor_difference_opportunities": 0,
+      "reasons": {
+        "both_fail_common_gain_requirement": 11,
+        "both_pass_all_requirements": 1
+      }
+    },
+    {
+      "case": "baseline_scheduled",
+      "seed": 27,
+      "run_id": "759c83e8946295e713894cb3",
+      "lr": 1e-05,
+      "identical_deployed_sequence": true,
+      "first_different_decision": null,
+      "local_accepts": 1,
+      "ir_accepts": 1,
+      "anchor_difference_opportunities": 0,
+      "reasons": {
+        "both_pass_all_requirements": 1,
+        "both_fail_common_gain_requirement": 10,
+        "common_gain_rejection_masks_clean_anchor_difference": 1
+      }
+    },
+    {
+      "case": "gamma0",
+      "seed": 7,
+      "run_id": "a9b3f3d5cedb1fc3ac18da65",
+      "lr": 1e-05,
+      "identical_deployed_sequence": true,
+      "first_different_decision": null,
+      "local_accepts": 8,
+      "ir_accepts": 8,
+      "anchor_difference_opportunities": 0,
+      "reasons": {
+        "both_fail_common_gain_requirement": 4,
+        "both_pass_all_requirements": 8
+      }
+    },
+    {
+      "case": "gamma0",
+      "seed": 17,
+      "run_id": "31a919a886f892b0d2793bcb",
+      "lr": 1e-05,
+      "identical_deployed_sequence": true,
+      "first_different_decision": null,
+      "local_accepts": 8,
+      "ir_accepts": 8,
+      "anchor_difference_opportunities": 0,
+      "reasons": {
+        "both_pass_all_requirements": 8,
+        "both_fail_common_gain_requirement": 4
+      }
+    },
+    {
+      "case": "gamma0",
+      "seed": 27,
+      "run_id": "191b285cb858585b9b34c510",
+      "lr": 1e-05,
+      "identical_deployed_sequence": true,
+      "first_different_decision": null,
+      "local_accepts": 6,
+      "ir_accepts": 6,
+      "anchor_difference_opportunities": 0,
+      "reasons": {
+        "both_pass_all_requirements": 6,
+        "both_fail_common_gain_requirement": 5,
+        "common_gain_rejection_masks_clean_anchor_difference": 1
+      }
+    },
+    {
+      "case": "stress_gamma0_lr1e4",
+      "seed": 7,
+      "run_id": "211f476493cefad5db866ff8",
+      "lr": 0.0001,
+      "identical_deployed_sequence": true,
+      "first_different_decision": null,
+      "local_accepts": 0,
+      "ir_accepts": 0,
+      "anchor_difference_opportunities": 0,
+      "reasons": {
+        "both_fail_common_gain_requirement": 12
+      }
+    },
+    {
+      "case": "stress_gamma0_lr1e4",
+      "seed": 17,
+      "run_id": "3fc1dc5230054906b161c6c0",
+      "lr": 0.0001,
+      "identical_deployed_sequence": true,
+      "first_different_decision": null,
+      "local_accepts": 1,
+      "ir_accepts": 1,
+      "anchor_difference_opportunities": 0,
+      "reasons": {
+        "both_fail_common_gain_requirement": 11,
+        "both_pass_all_requirements": 1
+      }
+    },
+    {
+      "case": "stress_gamma0_lr1e4",
+      "seed": 27,
+      "run_id": "2d480503a37cdde9b5c8b05a",
+      "lr": 0.0001,
+      "identical_deployed_sequence": true,
+      "first_different_decision": null,
+      "local_accepts": 0,
+      "ir_accepts": 0,
+      "anchor_difference_opportunities": 0,
+      "reasons": {
+        "both_fail_common_gain_requirement": 12
+      }
+    }
+  ],
+  "source_sha256": "e96d8580912d76c8117a182a12a741c25e6988ad18a4c082a57ba8198638fb9e",
+  "protected": {
+    "results\\metrics\\closed_loop_v1\\15f596b2efc08ce63cc7b420\\protocol.json": "3d2c30d7b57d5c27a99e704f0dcc4287ada766f917a49fc6082c191394f6b60e",
+    "results\\metrics\\closed_loop_v1\\15f596b2efc08ce63cc7b420\\completion.json": "6cb4177d7370ff3d1d1b0f71fdeee29801e6ac36ccc97b2c05756fa378debdec",
+    "results\\metrics\\closed_loop_v1\\15f596b2efc08ce63cc7b420\\cycles.csv": "8aad1b42c79eb245678476858b3112c70c84bd11ccc7b09876c72b8d250f08cb",
+    "results\\metrics\\closed_loop_v1\\15f596b2efc08ce63cc7b420\\local_gate_journal.json": "8894c4935d189621d757e949200caeb510f5c2e8c71390336a76dff449ab2a99",
+    "results\\metrics\\closed_loop_v1\\15f596b2efc08ce63cc7b420\\initial_reference_gate_journal.json": "cacb90006ebb589789ae5f49192ef46b609ac6c09b11b4afd2328a60122ba180",
+    "results\\metrics\\closed_loop_v1\\729bf6b86f3c89cb0d760558\\protocol.json": "17e9c6aed017b7be6fcec73c69df5396822b1b4a127187d8828b256d5f2ca410",
+    "results\\metrics\\closed_loop_v1\\729bf6b86f3c89cb0d760558\\completion.json": "38cbb41bf4176833f66c0f653b5fd983bf207daa311e427ac0f7e1123e777ac8",
+    "results\\metrics\\closed_loop_v1\\729bf6b86f3c89cb0d760558\\cycles.csv": "a77051b4b5bab01c29fabcd4f0290d1de09076c1c89274c07d1f8e825cf09672",
+    "results\\metrics\\closed_loop_v1\\729bf6b86f3c89cb0d760558\\local_gate_journal.json": "fd43bfdbbff243579695278355cfa5d3bf4999339b295607f2be84210f800d04",
+    "results\\metrics\\closed_loop_v1\\729bf6b86f3c89cb0d760558\\initial_reference_gate_journal.json": "855853cac547b4b69131fd10f90a200ed58b8241c561c14b99d5f8ec0392ec72",
+    "results\\metrics\\closed_loop_v1\\8d5201ab2a854f94b58559bf\\protocol.json": "4d1ed415bdc3d803500a3388599a88e8ca9a8ffd4cd9c272fd7d9a9bb8ca7b1d",
+    "results\\metrics\\closed_loop_v1\\8d5201ab2a854f94b58559bf\\completion.json": "921123d6f8d6228a61bd8cc29b582d9ad5b7061da1b561a397bda8e39c6199a0",
+    "results\\metrics\\closed_loop_v1\\8d5201ab2a854f94b58559bf\\cycles.csv": "17037c1d748b828fc338d508a870afe489ce47901ffa4d96a5ca46ae8694ff90",
+    "results\\metrics\\closed_loop_v1\\8d5201ab2a854f94b58559bf\\local_gate_journal.json": "f929d13ebc0949ad4a5a54126828cefbd48387fe49ae36b878025201dd0cbb1a",
+    "results\\metrics\\closed_loop_v1\\8d5201ab2a854f94b58559bf\\initial_reference_gate_journal.json": "91a5a11802542b23fe3d7ec8de71dc77a50cc02e0770ef2096528e985aa014e3",
+    "results\\metrics\\closed_loop_v1\\fe7e6516620d8ca3fa976bb7\\protocol.json": "ee2f8b8bbd25c7f6a6f8fbe7bd6b6b6c4c0079d3916c84e42e673501be94994c",
+    "results\\metrics\\closed_loop_v1\\fe7e6516620d8ca3fa976bb7\\completion.json": "6a1624d081385d61db2f7a18225e333f7f4be4e51163986f6b53b678b839a6d0",
+    "results\\metrics\\closed_loop_v1\\fe7e6516620d8ca3fa976bb7\\cycles.csv": "f2bd3cfc64c2717820eb81bb463df4c0936521b72ada7feabab375ff45312fa9",
+    "results\\metrics\\closed_loop_v1\\fe7e6516620d8ca3fa976bb7\\local_gate_journal.json": "631ab20a4096a201034d92bd3adfc1cbf0b9c9caed2e772223fe84875e05f6f9",
+    "results\\metrics\\closed_loop_v1\\fe7e6516620d8ca3fa976bb7\\initial_reference_gate_journal.json": "1daf0526e7dd409813f21814d24c67ac91128bd281e1c4fb527a5de35a47683c",
+    "results\\metrics\\closed_loop_v1\\54f45b118c117290ba525191\\protocol.json": "8c8e994988b225f8845b5816106bf184c927c7f8201308e221ee920c8db87e09",
+    "results\\metrics\\closed_loop_v1\\54f45b118c117290ba525191\\completion.json": "64a9307e65f771e7469669c177ba0621f8315ca7e120f45daed2f909559afb8f",
+    "results\\metrics\\closed_loop_v1\\54f45b118c117290ba525191\\cycles.csv": "36b9f1b03d6ab7252b20777a88f760bcad617ada4cc60fd0808a3d84e38b1ad7",
+    "results\\metrics\\closed_loop_v1\\54f45b118c117290ba525191\\local_gate_journal.json": "0ea3f2e9e3f8dfb87885ea53cc6d489181f2c56688044e89ded35232b361829f",
+    "results\\metrics\\closed_loop_v1\\54f45b118c117290ba525191\\initial_reference_gate_journal.json": "fc4b17388fca5670dbd6a8ed16b42035297aeb4c89ec0ab9338ef8d440661753",
+    "results\\metrics\\closed_loop_v1\\759c83e8946295e713894cb3\\protocol.json": "7403d74ade19df03b54ffe3b0e5fe395f8338439a03a952243cc0b65a09079f8",
+    "results\\metrics\\closed_loop_v1\\759c83e8946295e713894cb3\\completion.json": "833dec795dd798178d63abd7fdcc8db33b6a2f8752378d55dee4cc798b75c204",
+    "results\\metrics\\closed_loop_v1\\759c83e8946295e713894cb3\\cycles.csv": "de54c16cb8203b2987925485e0dd5c1f975b67e244da4328aeaa5a6daa90d3c4",
+    "results\\metrics\\closed_loop_v1\\759c83e8946295e713894cb3\\local_gate_journal.json": "964474379df51774132e7dc393d0c5515a6397ded5ae21313060f8bd122dab98",
+    "results\\metrics\\closed_loop_v1\\759c83e8946295e713894cb3\\initial_reference_gate_journal.json": "034408274b4853c3fb0122f8dbc28a5bb60f46ea35b23882ee63f064f7d2f9a2",
+    "results\\metrics\\closed_loop_v1\\a9b3f3d5cedb1fc3ac18da65\\protocol.json": "18687008401873748abed1891987cf14ea20936b5c395734122ed7413dd85e4d",
+    "results\\metrics\\closed_loop_v1\\a9b3f3d5cedb1fc3ac18da65\\completion.json": "c2c9d88050913b2a60e9b3dcac1091732159b93810dba6a1eabdb543b30de718",
+    "results\\metrics\\closed_loop_v1\\a9b3f3d5cedb1fc3ac18da65\\cycles.csv": "bbc16cacadfbd5701f886f1fde4d3e4ee2982c0d41267e9f39ba8e0e9aa204c1",
+    "results\\metrics\\closed_loop_v1\\a9b3f3d5cedb1fc3ac18da65\\local_gate_journal.json": "8260bffe88967ccb207665b9d54d11279666e2f5c28e4643e83044b7c45fb220",
+    "results\\metrics\\closed_loop_v1\\a9b3f3d5cedb1fc3ac18da65\\initial_reference_gate_journal.json": "22bcf7e1da61bd0fa6a31e4171e048db1f06ca805532b7dd17b356a1a45d32e3",
+    "results\\metrics\\closed_loop_v1\\31a919a886f892b0d2793bcb\\protocol.json": "016f108f29b58a9e865f460cc299601acd5c6e10ed37447d439403e5a839a09f",
+    "results\\metrics\\closed_loop_v1\\31a919a886f892b0d2793bcb\\completion.json": "909240389d4ebc8528e0c5f9e27cb055d57be389e23d411af7575ae209c184c0",
+    "results\\metrics\\closed_loop_v1\\31a919a886f892b0d2793bcb\\cycles.csv": "498546786037602c20cf8c486c9ed9de9fb99275430dbf62408896cf66a60a67",
+    "results\\metrics\\closed_loop_v1\\31a919a886f892b0d2793bcb\\local_gate_journal.json": "13295ce6d6c10bc4266588403ffefd476b43b3e29210d82bde2c0f4a991b0c36",
+    "results\\metrics\\closed_loop_v1\\31a919a886f892b0d2793bcb\\initial_reference_gate_journal.json": "46ca70eedfcbf50cf850fd62d352bb951d2b7c81aa84f79129320dda477d3564",
+    "results\\metrics\\closed_loop_v1\\191b285cb858585b9b34c510\\protocol.json": "45c6d7ab662d04f205c09585a091af0c15048e6ab0a44e79cdbcf625de675559",
+    "results\\metrics\\closed_loop_v1\\191b285cb858585b9b34c510\\completion.json": "c2d3ae87e40c55ac3fe1c283c7fa759a8ae0ecf6089ed472a824ce46bf9003d7",
+    "results\\metrics\\closed_loop_v1\\191b285cb858585b9b34c510\\cycles.csv": "47b8feb07170a5cddc7482886630ea3d83179af817d07a92b10d7b0d47779115",
+    "results\\metrics\\closed_loop_v1\\191b285cb858585b9b34c510\\local_gate_journal.json": "930d010a39a38ea42d601b76e4e943483ff18395e2f89c02aeb971d3041fe224",
+    "results\\metrics\\closed_loop_v1\\191b285cb858585b9b34c510\\initial_reference_gate_journal.json": "3952f454bba0cf2c881bd0c8fef4faa2bafc322d2ebcc9bc9dd980e95b8f3790",
+    "results\\metrics\\closed_loop_v1\\211f476493cefad5db866ff8\\protocol.json": "6d61a9d4e47056501921fd57da62687c6ec4c0dcec4065567de6af65ac0275c4",
+    "results\\metrics\\closed_loop_v1\\211f476493cefad5db866ff8\\completion.json": "ccf26074aab674314b178892b9b8f63ef31a443735284e009d20d56a7ba02cd9",
+    "results\\metrics\\closed_loop_v1\\211f476493cefad5db866ff8\\cycles.csv": "5e0051a092fd9d73edb4fe8db9d257a9d07a0bd06c4438ed290d4f25962fc505",
+    "results\\metrics\\closed_loop_v1\\211f476493cefad5db866ff8\\local_gate_journal.json": "db22232d4b9c44b4263adb90a1f2244ec94acfdbd7f91238fde1552fbab5ddc4",
+    "results\\metrics\\closed_loop_v1\\211f476493cefad5db866ff8\\initial_reference_gate_journal.json": "5ec3310765951834bfb45429b3c88dd745fb207e4ce922b02b327816e73e4e3c",
+    "results\\metrics\\closed_loop_v1\\3fc1dc5230054906b161c6c0\\protocol.json": "cfab417b23617cbf8326bd7663d0054b1fe6556a453d1bb593f9a7e0a1355ef1",
+    "results\\metrics\\closed_loop_v1\\3fc1dc5230054906b161c6c0\\completion.json": "9a311f4936666277c9085dfb656018ace6df74b65b409c1222b5570eaef976a8",
+    "results\\metrics\\closed_loop_v1\\3fc1dc5230054906b161c6c0\\cycles.csv": "14a1123db98b7d6422db3f5046174ac207d0b69688c5aa77935a8a95a107be4b",
+    "results\\metrics\\closed_loop_v1\\3fc1dc5230054906b161c6c0\\local_gate_journal.json": "28d2fe04f1542279cc39f507edec203f77fe8ef0044a0e28a5867d1dd8d94bfe",
+    "results\\metrics\\closed_loop_v1\\3fc1dc5230054906b161c6c0\\initial_reference_gate_journal.json": "d975849c6bd41f30010987ae85e26b1b0e4e84cd51218f75de04dcce02498694",
+    "results\\metrics\\closed_loop_v1\\2d480503a37cdde9b5c8b05a\\protocol.json": "da1d5a4867ffde20378874ffc91f35644459b1cc7d1f5629e0a6045b589230f4",
+    "results\\metrics\\closed_loop_v1\\2d480503a37cdde9b5c8b05a\\completion.json": "1ff27449bb78bed5e946eae76e1ab573e51ac6a45cc027c63f1dd5a894e3fbd3",
+    "results\\metrics\\closed_loop_v1\\2d480503a37cdde9b5c8b05a\\cycles.csv": "14313dd39c8b1c42b72151841a7c278022c1ff30ca1e15febd132bd765101f9d",
+    "results\\metrics\\closed_loop_v1\\2d480503a37cdde9b5c8b05a\\local_gate_journal.json": "9389bf7ba085d7c217eea3a9a463322dd80e39dccd438aff0b60ccdc262c6b27",
+    "results\\metrics\\closed_loop_v1\\2d480503a37cdde9b5c8b05a\\initial_reference_gate_journal.json": "b16d31f52b1c8a935ac4d1d07d3690ab518179f4a1bf86500f21e91d75786cd0"
+  }
+}

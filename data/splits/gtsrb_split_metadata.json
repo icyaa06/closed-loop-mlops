@@ -1,0 +1,32 @@
+{
+  "dataset": "GTSRB",
+  "split_seed": 42,
+  "experiment_seeds": [
+    7,
+    17,
+    27
+  ],
+  "classes": 43,
+  "official_train": 26640,
+  "official_test": 12630,
+  "target_fractions": {
+    "initial_train": 0.5,
+    "initial_val": 0.1,
+    "gate_val": 0.1,
+    "adaptation_stream": 0.25,
+    "drift_calibration": 0.05
+  },
+  "actual_counts": {
+    "initial_train": 12900,
+    "initial_val": 2820,
+    "gate_val": 2730,
+    "adaptation_stream": 6510,
+    "drift_calibration": 1680
+  },
+  "manifest_sha256": "0234ac28c1b267fef098194a26e8823baee26f2fbc48feb7ddd2604994d4bc7f",
+  "torchvision_version": "0.20.1+cu121",
+  "python_version": "3.12.8",
+  "group_rule": "class + track filename prefix; merge exact same-label training pixel duplicates",
+  "test_policy": "independent evaluation only",
+  "status": "provisional until protocol freeze"
+}

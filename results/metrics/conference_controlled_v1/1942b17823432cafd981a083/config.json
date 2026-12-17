@@ -1,0 +1,19 @@
+{
+  "status": "dev_frozen",
+  "official_test_authorized": false,
+  "protocol_sha256": "4bb78e920342907ed9c249cac0f340d56f7cfb18eafbc4289fb11d7a6a870029",
+  "mode": "controlled",
+  "initial_training_seed": 7,
+  "stream_seed": 7,
+  "scenario": "recurring",
+  "policies": [
+    "no_gate",
+    "local_gate",
+    "initial_reference_gate",
+    "frozen_model"
+  ],
+  "training": {
+    "lr": 1e-05,
+    "epochs": 2
+  }
+}

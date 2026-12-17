@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "utc": "2026-12-17T00:57:13.517793+00:00",
+  "logical_observations": 1440,
+  "unique_prediction_cases": 279,
+  "official_images_per_case": 12630,
+  "all_predictions_metrics_and_image_ids_recomputed": true,
+  "official_pixels_rechecked": true,
+  "protected_evidence_and_checkpoint_hashes_verified": true,
+  "official_pixels_sha256": "290557b18f036f7ed69c67796d26da69dffa37a765ea359da509bd355b95e4a7"
+}

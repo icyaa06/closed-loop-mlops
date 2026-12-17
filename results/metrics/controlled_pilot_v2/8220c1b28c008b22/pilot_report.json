@@ -1,0 +1,36 @@
+{
+  "status": "controlled_development_pilot_v2_complete",
+  "frozen_observations": 12,
+  "gate_decision_divergence_windows": 0,
+  "gate_weight_divergence_windows": 0,
+  "training": {
+    "lr": 1e-05,
+    "epochs": 2
+  },
+  "prior_pilot_sha256": "a109c2440ddfb8edbde2c7ccb6494c3e3495cde5e05fd214fbc92d2bce2d6d6a",
+  "sensitivity_sha256": "9947f3b1a0abbf7d67d33f680618052a9a5926255be958837132cdf7faebc307",
+  "run_key": "8220c1b28c008b22",
+  "attempts": 36,
+  "official_test_evaluated": false,
+  "drift_detection_performed": false,
+  "seed": 7,
+  "scenario": "recurring",
+  "initial_sha256": "8b0a0568464271c3c1d15209e057b178e86aa175261b8ca062924459c09f52f3",
+  "manifest_sha256": "0234ac28c1b267fef098194a26e8823baee26f2fbc48feb7ddd2604994d4bc7f",
+  "pilot_sha256": "8220c1b28c008b2244cf2e038b837397fbb6721409eeb652a7d90ae2f16d5a61",
+  "diagnostic_role": "initial_val_previously_used_for_checkpoint_selection",
+  "gate_role": "gate_val",
+  "summary_sha256": "56eb3dff1f1ba4b6938fcfa5b9312057b18c002e84b232f52ebb3dcf993ae37f",
+  "cycle_sha256": "3339c0cb296668fe9c47cd1fb818fa09e4743b3d69d2e540d53d4cfa1ed6077e",
+  "caveats": [
+    "Single model and seed; no inferential claim",
+    "No imposed detector in controlled experiment",
+    "All current window labels instantly available",
+    "Synthetic visual and changing class composition",
+    "Initial validation was used to select M0",
+    "Correlated frames within tracks",
+    "Timing excludes some orchestration and shared setup; cached diagnostics not comparable latency",
+    "Frozen acceptance rate is not applicable; diagnostic inference cost may be shared",
+    "Class-exposure changes are descriptive, not causal proof of forgetting"
+  ]
+}

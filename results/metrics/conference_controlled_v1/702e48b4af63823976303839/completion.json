@@ -1,0 +1,27 @@
+{
+  "status": "complete",
+  "run_id": "702e48b4af63823976303839",
+  "initial_training_seed": 7,
+  "stream_seed": 7,
+  "scenario": "recurring",
+  "reused_nb09": true,
+  "tuning_exposed": true,
+  "identity_sha256": "702e48b4af63823976303839294eea069c3303f110ad2bae4bcadaf076d9bf2a",
+  "protocol_sha256": "01ebb4b8be11892fbe2eb1dca9991f552cf6a6046411682a4750fd0ca6c01910",
+  "source_directory": "results/metrics/controlled_pilot_v2/8220c1b28c008b22",
+  "source_config_sha256": "d9936d241c0ee3b0f2a971637e20284ddbfd006eea720f7a278e34ecdd65563a",
+  "attempts": 36,
+  "observations": 48,
+  "frozen_observations": 12,
+  "gate_decision_divergence_windows": 0,
+  "gate_weight_divergence_windows": 0,
+  "official_test_evaluated": false,
+  "files": {
+    "cycle_diagnostics.csv": "9a6543c7742eff615f197a8af3b324726d20acdca8aa3508f70a5ba7b8241576",
+    "strategy_summary.csv": "3d3fa9e0c5d94c57670d06e83ae90c0581d65f3cf323a8b07598fb76e94d790c",
+    "per_class_diagnostics.csv": "f19b2f8168a1c76e7ebd42dbc4b6ff020f353dfb7bc2700c9e26f0ad32c9de1d",
+    "gate_decision_diagnostics.csv": "5d300028139ea598563b43f1ef5ff1a69e88db779d58dd5e989b29c71787fe51",
+    "gate_rejection_summary.csv": "b4f7314817c8ba159507599acea86f1542599952cd9b502c1d22a963943bee6f",
+    "class_exposure_diagnostics.csv": "7e8cda03da70f0b38e9c494f3414982d1ee23c7a8639eda94a75de28ef4f00da"
+  }
+}

@@ -1,0 +1,322 @@
+{
+  "protocol_sha256": "01ebb4b8be11892fbe2eb1dca9991f552cf6a6046411682a4750fd0ca6c01910",
+  "runs": [
+    {
+      "run_id": "702e48b4af63823976303839",
+      "identity": {
+        "status": "dev_frozen",
+        "official_test_authorized": false,
+        "protocol_sha256": "01ebb4b8be11892fbe2eb1dca9991f552cf6a6046411682a4750fd0ca6c01910",
+        "mode": "controlled",
+        "initial_training_seed": 7,
+        "stream_seed": 7,
+        "scenario": "recurring",
+        "policies": [
+          "no_gate",
+          "local_gate",
+          "initial_reference_gate",
+          "frozen_model"
+        ],
+        "training": {
+          "lr": 1e-05,
+          "epochs": 2
+        }
+      },
+      "stage": "A_NB10",
+      "expected_attempts": 36,
+      "expected_observations": 48
+    },
+    {
+      "run_id": "e47b98a0f7df89d0ffae6ff7",
+      "identity": {
+        "status": "dev_frozen",
+        "official_test_authorized": false,
+        "protocol_sha256": "01ebb4b8be11892fbe2eb1dca9991f552cf6a6046411682a4750fd0ca6c01910",
+        "mode": "controlled",
+        "initial_training_seed": 7,
+        "stream_seed": 7,
+        "scenario": "no_drift",
+        "policies": [
+          "no_gate",
+          "local_gate",
+          "initial_reference_gate",
+          "frozen_model"
+        ],
+        "training": {
+          "lr": 1e-05,
+          "epochs": 2
+        }
+      },
+      "stage": "NB14_planned",
+      "expected_attempts": 36,
+      "expected_observations": 48
+    },
+    {
+      "run_id": "3adfa8df364d9cf8081cf791",
+      "identity": {
+        "status": "dev_frozen",
+        "official_test_authorized": false,
+        "protocol_sha256": "01ebb4b8be11892fbe2eb1dca9991f552cf6a6046411682a4750fd0ca6c01910",
+        "mode": "controlled",
+        "initial_training_seed": 7,
+        "stream_seed": 7,
+        "scenario": "abrupt",
+        "policies": [
+          "no_gate",
+          "local_gate",
+          "initial_reference_gate",
+          "frozen_model"
+        ],
+        "training": {
+          "lr": 1e-05,
+          "epochs": 2
+        }
+      },
+      "stage": "NB14_planned",
+      "expected_attempts": 36,
+      "expected_observations": 48
+    },
+    {
+      "run_id": "c461120ad6cbdad45573c475",
+      "identity": {
+        "status": "dev_frozen",
+        "official_test_authorized": false,
+        "protocol_sha256": "01ebb4b8be11892fbe2eb1dca9991f552cf6a6046411682a4750fd0ca6c01910",
+        "mode": "controlled",
+        "initial_training_seed": 7,
+        "stream_seed": 7,
+        "scenario": "gradual",
+        "policies": [
+          "no_gate",
+          "local_gate",
+          "initial_reference_gate",
+          "frozen_model"
+        ],
+        "training": {
+          "lr": 1e-05,
+          "epochs": 2
+        }
+      },
+      "stage": "NB14_planned",
+      "expected_attempts": 36,
+      "expected_observations": 48
+    },
+    {
+      "run_id": "fc9aec90cbb3de803da1c702",
+      "identity": {
+        "status": "dev_frozen",
+        "official_test_authorized": false,
+        "protocol_sha256": "01ebb4b8be11892fbe2eb1dca9991f552cf6a6046411682a4750fd0ca6c01910",
+        "mode": "controlled",
+        "initial_training_seed": 7,
+        "stream_seed": 17,
+        "scenario": "recurring",
+        "policies": [
+          "no_gate",
+          "local_gate",
+          "initial_reference_gate",
+          "frozen_model"
+        ],
+        "training": {
+          "lr": 1e-05,
+          "epochs": 2
+        }
+      },
+      "stage": "A_NB10",
+      "expected_attempts": 36,
+      "expected_observations": 48
+    },
+    {
+      "run_id": "ae9091eaf46fb0ad89367009",
+      "identity": {
+        "status": "dev_frozen",
+        "official_test_authorized": false,
+        "protocol_sha256": "01ebb4b8be11892fbe2eb1dca9991f552cf6a6046411682a4750fd0ca6c01910",
+        "mode": "controlled",
+        "initial_training_seed": 7,
+        "stream_seed": 17,
+        "scenario": "no_drift",
+        "policies": [
+          "no_gate",
+          "local_gate",
+          "initial_reference_gate",
+          "frozen_model"
+        ],
+        "training": {
+          "lr": 1e-05,
+          "epochs": 2
+        }
+      },
+      "stage": "NB14_planned",
+      "expected_attempts": 36,
+      "expected_observations": 48
+    },
+    {
+      "run_id": "e85f2ed45e02120a2e7f2f33",
+      "identity": {
+        "status": "dev_frozen",
+        "official_test_authorized": false,
+        "protocol_sha256": "01ebb4b8be11892fbe2eb1dca9991f552cf6a6046411682a4750fd0ca6c01910",
+        "mode": "controlled",
+        "initial_training_seed": 7,
+        "stream_seed": 17,
+        "scenario": "abrupt",
+        "policies": [
+          "no_gate",
+          "local_gate",
+          "initial_reference_gate",
+          "frozen_model"
+        ],
+        "training": {
+          "lr": 1e-05,
+          "epochs": 2
+        }
+      },
+      "stage": "NB14_planned",
+      "expected_attempts": 36,
+      "expected_observations": 48
+    },
+    {
+      "run_id": "13f012e473e9821697da328e",
+      "identity": {
+        "status": "dev_frozen",
+        "official_test_authorized": false,
+        "protocol_sha256": "01ebb4b8be11892fbe2eb1dca9991f552cf6a6046411682a4750fd0ca6c01910",
+        "mode": "controlled",
+        "initial_training_seed": 7,
+        "stream_seed": 17,
+        "scenario": "gradual",
+        "policies": [
+          "no_gate",
+          "local_gate",
+          "initial_reference_gate",
+          "frozen_model"
+        ],
+        "training": {
+          "lr": 1e-05,
+          "epochs": 2
+        }
+      },
+      "stage": "NB14_planned",
+      "expected_attempts": 36,
+      "expected_observations": 48
+    },
+    {
+      "run_id": "e610ebf5875c7a08dfb2adb2",
+      "identity": {
+        "status": "dev_frozen",
+        "official_test_authorized": false,
+        "protocol_sha256": "01ebb4b8be11892fbe2eb1dca9991f552cf6a6046411682a4750fd0ca6c01910",
+        "mode": "controlled",
+        "initial_training_seed": 7,
+        "stream_seed": 27,
+        "scenario": "recurring",
+        "policies": [
+          "no_gate",
+          "local_gate",
+          "initial_reference_gate",
+          "frozen_model"
+        ],
+        "training": {
+          "lr": 1e-05,
+          "epochs": 2
+        }
+      },
+      "stage": "A_NB10",
+      "expected_attempts": 36,
+      "expected_observations": 48
+    },
+    {
+      "run_id": "13a4e4b8731a0c26460a6f9d",
+      "identity": {
+        "status": "dev_frozen",
+        "official_test_authorized": false,
+        "protocol_sha256": "01ebb4b8be11892fbe2eb1dca9991f552cf6a6046411682a4750fd0ca6c01910",
+        "mode": "controlled",
+        "initial_training_seed": 7,
+        "stream_seed": 27,
+        "scenario": "no_drift",
+        "policies": [
+          "no_gate",
+          "local_gate",
+          "initial_reference_gate",
+          "frozen_model"
+        ],
+        "training": {
+          "lr": 1e-05,
+          "epochs": 2
+        }
+      },
+      "stage": "NB14_planned",
+      "expected_attempts": 36,
+      "expected_observations": 48
+    },
+    {
+      "run_id": "2da784edbc3d54378aea8ac5",
+      "identity": {
+        "status": "dev_frozen",
+        "official_test_authorized": false,
+        "protocol_sha256": "01ebb4b8be11892fbe2eb1dca9991f552cf6a6046411682a4750fd0ca6c01910",
+        "mode": "controlled",
+        "initial_training_seed": 7,
+        "stream_seed": 27,
+        "scenario": "abrupt",
+        "policies": [
+          "no_gate",
+          "local_gate",
+          "initial_reference_gate",
+          "frozen_model"
+        ],
+        "training": {
+          "lr": 1e-05,
+          "epochs": 2
+        }
+      },
+      "stage": "NB14_planned",
+      "expected_attempts": 36,
+      "expected_observations": 48
+    },
+    {
+      "run_id": "3094fae28384dff2f72d4c34",
+      "identity": {
+        "status": "dev_frozen",
+        "official_test_authorized": false,
+        "protocol_sha256": "01ebb4b8be11892fbe2eb1dca9991f552cf6a6046411682a4750fd0ca6c01910",
+        "mode": "controlled",
+        "initial_training_seed": 7,
+        "stream_seed": 27,
+        "scenario": "gradual",
+        "policies": [
+          "no_gate",
+          "local_gate",
+          "initial_reference_gate",
+          "frozen_model"
+        ],
+        "training": {
+          "lr": 1e-05,
+          "epochs": 2
+        }
+      },
+      "stage": "NB14_planned",
+      "expected_attempts": 36,
+      "expected_observations": 48
+    }
+  ],
+  "independent_initial_pairs": {
+    "pairs": [
+      [
+        7,
+        7
+      ],
+      [
+        17,
+        17
+      ],
+      [
+        27,
+        27
+      ]
+    ],
+    "status": "planned: independent initial checkpoints in NB15; shared (7,7) counted once"
+  }
+}

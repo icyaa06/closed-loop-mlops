@@ -1,0 +1,34 @@
+{
+  "created_utc": "2026-12-17T08:11:56.361669+00:00",
+  "kind": "Post-hoc descriptive extension; original official protocol and outcomes remain unchanged",
+  "primary_cohorts": [
+    "paired_initial_stream_seeds_15",
+    "fixed_M0_streams_14"
+  ],
+  "snapshots": "initial and terminal only",
+  "flip_denominator": "All official images N; conditional rate on baseline-correct images is a separately named column",
+  "clean_reference": "Initial model on the same clean images",
+  "current_reference": "Frozen initial model on the identical terminal condition; never clean-versus-corrupted prediction comparison",
+  "development_grid": {
+    "clean_accuracy_and_macro_f1_tolerances": [
+      0.0,
+      0.0025,
+      0.005,
+      0.01,
+      0.02,
+      0.05
+    ],
+    "min_fixed_bank_accuracy_gains": [
+      0.0,
+      0.0025,
+      0.005,
+      0.01,
+      0.02
+    ]
+  },
+  "grid_population": "Observed local/initial-reference candidate pairs with identical parent and candidate checkpoints",
+  "grid_limits": "One-step decisions on saved metrics only; not new policy trajectories or threshold selection; no official metrics used to select a threshold",
+  "no_new_hypothesis_test_or_superiority_claim": true,
+  "no_training": true,
+  "no_inference": true
+}

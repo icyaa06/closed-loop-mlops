@@ -1,0 +1,47 @@
+{
+  "status": "sensitivity_complete",
+  "run_key": "9947f3b1a0abbf7d",
+  "attempts": 20,
+  "configuration_count": 5,
+  "windows": [
+    1,
+    2,
+    5,
+    8
+  ],
+  "seed": 7,
+  "initial_sha256": "8b0a0568464271c3c1d15209e057b178e86aa175261b8ca062924459c09f52f3",
+  "manifest_sha256": "0234ac28c1b267fef098194a26e8823baee26f2fbc48feb7ddd2604994d4bc7f",
+  "identity_sha256": "9947f3b1a0abbf7d67d33f680618052a9a5926255be958837132cdf7faebc307",
+  "official_test_evaluated": false,
+  "actual_gate_deployments": 0,
+  "training_seconds": 134.6859840999241,
+  "evaluation_seconds": 392.06832349987235,
+  "total_trial_seconds": 540.7368865000317,
+  "skipped_steps": 0,
+  "recommendation": {
+    "status": "candidate_for_sequential_development_pilot",
+    "configuration": "C",
+    "training": {
+      "lr": 1e-05,
+      "epochs": 2
+    },
+    "selection_rule": "mean clean accuracy and F1 >= -1 pp, mean nonclean shifted accuracy gain >0, >=2 positive nonclean windows, >=1 nonclean all-check pass; rank shift accuracy gain, clean F1, epochs, ID; otherwise none",
+    "official_test_authorized": false,
+    "requires_review": true,
+    "gate_thresholds_unchanged": {
+      "clean_tolerance": 0.01,
+      "min_shift_gain": 0.01,
+      "macro_f1_tolerance": 0.01
+    }
+  },
+  "results_sha256": "b0bf9f57f63817edec783d0dfcb3908ba872de9579dd6de8e8ca1c690198d88e",
+  "summary_sha256": "aaa957d5e0d751c96773008b01a09614efad4c6d1b36266aa90cf31cf65c3852",
+  "limitations": [
+    "Calibration reused from severity selection; no independent test claim",
+    "Four selected windows and one seed",
+    "One-step attempts, not sequential adaptation",
+    "Class composition and visual shift coexist",
+    "Frozen trajectory derived from prior unchanged M0; no new latency measurement"
+  ]
+}

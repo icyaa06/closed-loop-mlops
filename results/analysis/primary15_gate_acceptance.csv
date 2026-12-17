@@ -1,0 +1,5 @@
+policy,attempts,accepted
+frozen_model,0,0
+initial_reference_gate,996,13
+local_gate,996,12
+no_gate,996,996

@@ -1,0 +1,25 @@
+{
+  "status": "controlled_development_pilot_complete",
+  "run_key": "a109c2440ddfb8ed",
+  "attempts": 36,
+  "official_test_evaluated": false,
+  "drift_detection_performed": false,
+  "seed": 7,
+  "scenario": "recurring",
+  "initial_sha256": "8b0a0568464271c3c1d15209e057b178e86aa175261b8ca062924459c09f52f3",
+  "manifest_sha256": "0234ac28c1b267fef098194a26e8823baee26f2fbc48feb7ddd2604994d4bc7f",
+  "pilot_sha256": "a109c2440ddfb8edbde2c7ccb6494c3e3495cde5e05fd214fbc92d2bce2d6d6a",
+  "diagnostic_role": "initial_val_previously_used_for_checkpoint_selection",
+  "gate_role": "gate_val",
+  "summary_sha256": "226e9d0bef66e3df15474de7c97e9295d141101eead6ed925194f0cc15f430a0",
+  "cycle_sha256": "7a525e4fea68783840ce9acf63904a1624ad638cb509a1edf9e9f3059e70fb07",
+  "caveats": [
+    "Single model and seed; no inferential claim",
+    "No imposed detector in controlled experiment",
+    "All current window labels instantly available",
+    "Synthetic visual and changing class composition",
+    "Initial validation was used to select M0",
+    "Correlated frames within tracks",
+    "Timing excludes some orchestration and shared setup; cached diagnostics not comparable latency"
+  ]
+}

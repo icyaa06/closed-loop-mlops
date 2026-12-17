@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "completed_utc": "2026-12-17T09:54:31.088949+00:00",
+  "canonical_notebooks": 23,
+  "unit_tests_run": 124,
+  "unit_tests_success": true,
+  "read_only_results_notebooks_executed": 2,
+  "csv_tables_checked": 4759,
+  "csv_tables_with_portable_metadata": 1,
+  "measurement_cells_preserved": true,
+  "prediction_regression_metrics_reproduced": true,
+  "model_training_or_inference_performed": false,
+  "unit_tests_skipped": 1,
+  "unit_tests_passed": 123,
+  "obsolete_preparation_tables_excluded": 4,
+  "published_csv_tables": 4755,
+  "read_only_notebooks_executed": 3
+}

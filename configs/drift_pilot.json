@@ -1,0 +1,100 @@
+{
+  "controlled_attempts": "each window, including clean",
+  "design_id": "visual_drift_pilot_v1",
+  "historical_replay": false,
+  "label_budget": "all images in current window",
+  "label_delay_batches": 0,
+  "manifest_sha256": "0234ac28c1b267fef098194a26e8823baee26f2fbc48feb7ddd2604994d4bc7f",
+  "n_batches": 12,
+  "official_test_authorized": false,
+  "partition": "random whole groups once per seed, approx equal group counts",
+  "seeds": [
+    7,
+    17,
+    27
+  ],
+  "severity_parameters": {
+    "blur": {
+      "levels": [
+        0.012,
+        0.025,
+        0.04,
+        0.06,
+        0.085
+      ],
+      "parameter": "Gaussian radius / shorter side"
+    },
+    "brightness": {
+      "levels": [
+        0.85,
+        0.7,
+        0.55,
+        0.4,
+        0.25
+      ],
+      "parameter": "brightness multiplier (darkening)"
+    },
+    "contrast": {
+      "levels": [
+        0.85,
+        0.7,
+        0.55,
+        0.4,
+        0.25
+      ],
+      "parameter": "contrast multiplier"
+    },
+    "fog": {
+      "levels": [
+        0.12,
+        0.23,
+        0.35,
+        0.48,
+        0.62
+      ],
+      "parameter": "haze blend strength"
+    },
+    "frost": {
+      "levels": [
+        0.12,
+        0.22,
+        0.33,
+        0.46,
+        0.58
+      ],
+      "parameter": "procedural frost-like overlay strength"
+    },
+    "gaussian_noise": {
+      "levels": [
+        0.025,
+        0.05,
+        0.08,
+        0.12,
+        0.17
+      ],
+      "parameter": "pixel sigma on [0,1]"
+    },
+    "pixelation": {
+      "levels": [
+        0.85,
+        0.65,
+        0.48,
+        0.32,
+        0.2
+      ],
+      "parameter": "downsample side fraction"
+    }
+  },
+  "status": "draft",
+  "training_corruptions": [
+    "blur",
+    "brightness",
+    "gaussian_noise"
+  ],
+  "unseen_corruptions": [
+    "fog",
+    "frost",
+    "contrast",
+    "pixelation"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "status": "development_candidate",
+  "selected": "visual_mmd",
+  "reason": "Highest balanced accuracy among eligible alternatives; tie: lower FPR, higher minimum condition TPR, fixed method order",
+  "design_sha256": "e7b94bbd73f68014725e591890d4bc510f6f84f8a3cc5cdf770d66dedf7ffa3d",
+  "detector_state_sha256": "edc644ea53917fcad17d826d07ba2a565463c9a5d1f2e2878c0b0a95d0744410",
+  "selection_rule": {
+    "max_fpr": 0.1,
+    "min_tpr": 0.6,
+    "min_per_condition_tpr": 0.3,
+    "ranking": "balanced_accuracy desc, fpr asc, min_condition_tpr desc, fixed order"
+  },
+  "activation_authorized": false
+}

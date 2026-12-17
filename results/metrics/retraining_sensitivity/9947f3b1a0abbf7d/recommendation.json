@@ -1,0 +1,16 @@
+{
+  "status": "candidate_for_sequential_development_pilot",
+  "configuration": "C",
+  "training": {
+    "lr": 1e-05,
+    "epochs": 2
+  },
+  "selection_rule": "mean clean accuracy and F1 >= -1 pp, mean nonclean shifted accuracy gain >0, >=2 positive nonclean windows, >=1 nonclean all-check pass; rank shift accuracy gain, clean F1, epochs, ID; otherwise none",
+  "official_test_authorized": false,
+  "requires_review": true,
+  "gate_thresholds_unchanged": {
+    "clean_tolerance": 0.01,
+    "min_shift_gain": 0.01,
+    "macro_f1_tolerance": 0.01
+  }
+}

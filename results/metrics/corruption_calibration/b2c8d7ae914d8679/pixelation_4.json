@@ -1,0 +1,15 @@
+{
+  "corruption": "pixelation",
+  "severity": 4,
+  "loss": 2.474602358681815,
+  "accuracy": 0.55,
+  "macro_f1": 0.5051115568227408,
+  "balanced_accuracy": 0.553875968992248,
+  "images": 1680,
+  "validation_seconds": 12.916701499983901,
+  "identity_sha256": "b2c8d7ae914d86798b8f10dda2f78cf3782d389b93dbb00c87f3fe0706330714",
+  "predictions_sha256": "75ae855d9b0569c8fd36ff49e6180a5291cece28c898514e1455813ed83550d7",
+  "peak_allocated_vram_mib": 150.0556640625,
+  "peak_reserved_vram_mib": 200.0,
+  "process_rss_after_mib": 1177.25390625
+}

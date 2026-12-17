@@ -1,0 +1,35 @@
+{
+  "authorization": "User instructed proceeding to results after cancelling optional held-out computation",
+  "endpoints": [
+    "terminal clean accuracy and change from initial",
+    "terminal current accuracy and gain versus matched frozen baseline"
+  ],
+  "contrasts": [
+    "initial_reference_minus_local_gate",
+    "initial_reference_minus_no_gate",
+    "initial_reference_minus_frozen_model"
+  ],
+  "cohorts_separate": true,
+  "paired_training_and_stream_seeds_15": [
+    7,
+    17,
+    27
+  ],
+  "fixed_initial_stream_seeds_14": [
+    7,
+    17,
+    27
+  ],
+  "resamples": 2000,
+  "seed": 2027,
+  "bootstrap_unit": "One shared iid official-image resample across every model, policy and seed; conditional on trained models; percentile 95% intervals",
+  "no_formal_p_values_or_noninferiority": true,
+  "macro_f1": "Per-run point estimates and descriptive summaries; no bootstrap F1 claim",
+  "limitations": [
+    "Only three joint initial/stream seed replicates",
+    "Official track IDs unavailable; correlated frames can make image intervals too narrow",
+    "Scope amended for budget after official test began",
+    "Partial held-out evaluations excluded from primary conclusions",
+    "Terminal current conditions contain only final declared clean/blur cases, not all intermediate corruption types"
+  ]
+}

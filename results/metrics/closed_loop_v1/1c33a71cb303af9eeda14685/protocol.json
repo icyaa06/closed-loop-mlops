@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "status": "dev_frozen",
+  "official_test_authorized": false,
+  "parent_protocol": "01ebb4b8be11892fbe2eb1dca9991f552cf6a6046411682a4750fd0ca6c01910",
+  "robustness_report_sha256": "a6b8fb41e7f954fef776e55660c9767668479b21e4ce3e5559ee6fde9cae19c2",
+  "detector_state_sha256": "edc644ea53917fcad17d826d07ba2a565463c9a5d1f2e2878c0b0a95d0744410",
+  "detector": "visual_mmd",
+  "activation_scope": "research integration only; high visual FPR retained and reported",
+  "stream_seed": 27,
+  "initial_seed": 7,
+  "scenario": "no_drift",
+  "mode": "triggered",
+  "training": {
+    "lr": 1e-05,
+    "epochs": 2,
+    "batch_size": 64,
+    "replay": false
+  },
+  "label_delay_batches": 0,
+  "label_budget": "all current-window labels",
+  "gate_protocol": "fixed_bank_v1",
+  "gate_bank": [
+    {
+      "corruption": "blur",
+      "severity": 1,
+      "mix_high_fraction": null
+    },
+    {
+      "corruption": "blur",
+      "severity": 2,
+      "mix_high_fraction": null
+    },
+    {
+      "corruption": "brightness",
+      "severity": 3,
+      "mix_high_fraction": null
+    },
+    {
+      "corruption": "gaussian_noise",
+      "severity": 2,
+      "mix_high_fraction": null
+    }
+  ],
+  "gate_gain": "unweighted mean accuracy across four fixed corruption-bank conditions; candidate minus current",
+  "clean_constraints": "gate_val clean vs current (local) or immutable M0 (initial-reference)",
+  "thresholds": {
+    "clean_tolerance": 0.01,
+    "min_shift_gain": 0.01,
+    "macro_f1_tolerance": 0.01
+  },
+  "gate_seed": 13001,
+  "gate_metadata_access": "no current condition/scenario/drift truth",
+  "deterministic_algorithms": true,
+  "cublas_workspace": ":4096:8",
+  "attention_backend": "math",
+  "tf32": false,
+  "modules": {
+    "closed_loop_v1.py": "541110cfacb9cb83ce51c4d9c01688c8fec75549fa58779573954c13632cbbff",
+    "run_experiments.py": "ed67dd82529b3b0b76fc0a2792a385f692b09f1ebb9a1237222296a40ff11c8a",
+    "features.py": "342196bb54d4e0d0682cac91bdc9aafdd386583722addf26ab72e9d8d7b08c69",
+    "drift_detection.py": "5a411f91d50867232e153a0debf261f54af94d9876f545cfb79bc4c724ab36ac",
+    "drift_robustness.py": "22e689a9363226633018a22f34c064a96bdcda0f86de8fe1340a6f9bef609026",
+    "drift_evaluation.py": "8940bc5a57df674c516abdf1d54a6d9a8cfdba4d02b8e04662888db6c742c339",
+    "retraining.py": "4f864aeb0e00eed5b578032aa106a183d2abb5574e9f5c98e652ae238cec4158",
+    "validation_gates.py": "f1b96a1f3eeff57745ce0209ea9f78873950a06ad50ba3cab9dc79a5e3e2262b",
+    "controlled_pilot.py": "86c6ffe8ac249e6271b068c9c2e75130eee7da62c1ff68224cd9aca252c41d0e",
+    "model_registry.py": "d0bcab903b85b32248e40faffdc724c491a1a5eb4872d66c7390b4fcd0b5cced",
+    "experiment_state.py": "fb7f9f91b87eb6de0ab3a69f3dc9c05bfb24ab3c00b5c8ec5f5b11ec68c848f9",
+    "experiment_runner.py": "b0f280bd69ec2ad9a3d83f2b74a42bb58157c15cca477f7c1d5a79be495c0f01"
+  },
+  "limitations": [
+    "Exploratory development; detector selected after NB12",
+    "Fixed bank measures robustness, not current-condition gain",
+    "NB10 oracle-gate results are separate and not directly equivalent",
+    "Twelve windows do not establish 100+ window retention",
+    "Three stream seeds conditional on one initial model; not independent initial trainings"
+  ]
+}

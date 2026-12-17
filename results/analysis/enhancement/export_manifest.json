@@ -1,0 +1,22 @@
+{
+  "format": "portable research export",
+  "files": {
+    "analysis_specification.json": "57e9fc20bf62f85f27688e57add5f9be0d8e7c8de26121ebf9ee1f3bc380ca58",
+    "analysis_summary.json": "52760af1cd215bb9a42956290e6f0ec947c7e556a61d62c90d978bcebeee2458",
+    "balanced_primary15_flip_overview.csv": "5fbe106686a5720e628c9050e0d26c0a1fa281c658e49026bfa664f961ac9306",
+    "ENHANCED_RESULTS_RU.md": "ec41095d5474f4d6e7a2522dcf4fca4db00a48bedc226eebbcff9113b94beb24",
+    "exploratory_saved_candidate_threshold_grid.csv": "887d0c1e4065edd2f3361adc45a65e2c2a7bf05c9311b8dabee2a57bc377e981",
+    "flip_seed_summary.csv": "892a6946311e0d05cb81fd6a6a9f6a419ed5425a1c1c55334a9f736818abd12a",
+    "FORMAL_PROPERTIES_RU.md": "b433b4f194d654293e761670627ba2b097df83ebe3b0823513a1488fe987289e",
+    "gate_decision_bottlenecks.png": "6fe0b7d65f4e2c1e1fb09ccf00e2020b13043d4e0c8baa191d47343a1e1329af",
+    "gate_decision_bottlenecks.svg": "723a5e5c73bcedfac76d5addb8564103c14a4e9d6f1ee6342f2f61e8befa872b",
+    "initial_reference_minus_local_flips.csv": "e60275dff853a71236a3fd789e41aab3c514ca1262c1eb6bbf5eea77c302a465",
+    "negative_and_positive_flips.png": "d6b3119ceceefa6927e42b704e4aff6f135a06d31412b7cc14b5266cec597ff4",
+    "negative_and_positive_flips.svg": "f04cd59adfc5702b5b1be4aeae9190c7b0bba6e3dcb226ab1f5086bffbe15055",
+    "paired_gate_decisions.csv": "661f53f0c9b37359206375b48642a70b768bad551e6d70150c1b41a06892919f",
+    "prediction_regressions_per_class.csv": "cfdb3ff48c4e8e2e98f457b6350b0f9f27951e22b7a6066ad7c7ba3b23e750e8",
+    "prediction_regressions_per_run.csv": "0fc1ea8f5e2c62719d0f1e0d9928e58336587ea2da0be3ea2167247fb2e68498",
+    "saved_candidate_decision_grid.png": "05594154a0b354d41856e2ceb30a6d3cd37a56da0ddc8b5f28d4c054da29412f",
+    "saved_candidate_decision_grid.svg": "b0a9b6f0980d013a0c1e447574ebe7709b0d3222206641f83135e4ae61729594"
+  }
+}

@@ -1,0 +1,509 @@
+{
+  "stage": "controlled_development_pilot_v2",
+  "status": "pilot_frozen",
+  "official_test_authorized": false,
+  "model": "deit_tiny_patch16_224.fb_in1k",
+  "seed": 7,
+  "scenario": "recurring",
+  "manifest_sha256": "0234ac28c1b267fef098194a26e8823baee26f2fbc48feb7ddd2604994d4bc7f",
+  "initial_sha256": "8b0a0568464271c3c1d15209e057b178e86aa175261b8ca062924459c09f52f3",
+  "proposal_sha256": "0b1d9fca877c3933a2fa37074f43dfd31986e2e069f5b36a9724051e45a353fe",
+  "window_sha256": "119acc7a8cf00fe71b7d6dff6ab1d72a427ac38c422f1b0393170d95b7db754c",
+  "model_config": {
+    "schema_version": 2,
+    "model": "deit_tiny_patch16_224.fb_in1k",
+    "seed": 7,
+    "run_tag": "v2",
+    "manifest_sha256": "0234ac28c1b267fef098194a26e8823baee26f2fbc48feb7ddd2604994d4bc7f",
+    "pretrained_sha256": "21d4764d94f6c3ffdb6da3581115a0a1ee2d505537d96883b540e54766407c9e",
+    "pretrained_repo": "timm/deit_tiny_patch16_224.fb_in1k",
+    "num_classes": 43,
+    "epochs": 10,
+    "batch_size": 64,
+    "lr": 0.0003,
+    "weight_decay": 0.01,
+    "clip_norm": 1.0,
+    "scheduler": "one_epoch_low_lr_then_cosine_floor_0.05",
+    "amp": "fp16",
+    "amp_init_scale": 1024,
+    "image_size": 224,
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "interpolation": "bicubic",
+    "optimizer": "AdamW",
+    "loss": "unweighted_cross_entropy",
+    "selection": "initial_val_macro_f1",
+    "training_role": "initial_train",
+    "validation_role": "initial_val",
+    "workers": 0,
+    "augmentation": "none",
+    "epoch_seed_rule": "seed + 10000 * epoch",
+    "python": "3.12.8",
+    "torch": "2.5.1+cu121",
+    "timm": "1.0.31",
+    "torchvision": "0.20.1+cu121",
+    "cuda": "12.1",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "schedules": {
+    "abrupt": [
+      {
+        "batch_id": 1,
+        "event_id": "window_001",
+        "corruption": "clean",
+        "severity": 0,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 2,
+        "event_id": "window_002",
+        "corruption": "clean",
+        "severity": 0,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 3,
+        "event_id": "window_003",
+        "corruption": "clean",
+        "severity": 0,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 4,
+        "event_id": "window_004",
+        "corruption": "blur",
+        "severity": 2,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 5,
+        "event_id": "window_005",
+        "corruption": "blur",
+        "severity": 2,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 6,
+        "event_id": "window_006",
+        "corruption": "blur",
+        "severity": 2,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 7,
+        "event_id": "window_007",
+        "corruption": "blur",
+        "severity": 2,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 8,
+        "event_id": "window_008",
+        "corruption": "blur",
+        "severity": 2,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 9,
+        "event_id": "window_009",
+        "corruption": "blur",
+        "severity": 2,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 10,
+        "event_id": "window_010",
+        "corruption": "blur",
+        "severity": 2,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 11,
+        "event_id": "window_011",
+        "corruption": "blur",
+        "severity": 2,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 12,
+        "event_id": "window_012",
+        "corruption": "blur",
+        "severity": 2,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      }
+    ],
+    "gradual": [
+      {
+        "batch_id": 1,
+        "event_id": "window_001",
+        "corruption": "clean",
+        "severity": 0,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 2,
+        "event_id": "window_002",
+        "corruption": "clean",
+        "severity": 0,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 3,
+        "event_id": "window_003",
+        "corruption": "clean",
+        "severity": 0,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 4,
+        "event_id": "window_004",
+        "corruption": "blur",
+        "severity": 2,
+        "mix_high_fraction": 0.0,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 5,
+        "event_id": "window_005",
+        "corruption": "blur",
+        "severity": 2,
+        "mix_high_fraction": 0.125,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 6,
+        "event_id": "window_006",
+        "corruption": "blur",
+        "severity": 2,
+        "mix_high_fraction": 0.25,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 7,
+        "event_id": "window_007",
+        "corruption": "blur",
+        "severity": 2,
+        "mix_high_fraction": 0.375,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 8,
+        "event_id": "window_008",
+        "corruption": "blur",
+        "severity": 2,
+        "mix_high_fraction": 0.5,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 9,
+        "event_id": "window_009",
+        "corruption": "blur",
+        "severity": 2,
+        "mix_high_fraction": 0.625,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 10,
+        "event_id": "window_010",
+        "corruption": "blur",
+        "severity": 2,
+        "mix_high_fraction": 0.75,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 11,
+        "event_id": "window_011",
+        "corruption": "blur",
+        "severity": 2,
+        "mix_high_fraction": 0.875,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 12,
+        "event_id": "window_012",
+        "corruption": "blur",
+        "severity": 2,
+        "mix_high_fraction": 1.0,
+        "scheduled_attempt": true
+      }
+    ],
+    "no_drift": [
+      {
+        "batch_id": 1,
+        "event_id": "window_001",
+        "corruption": "clean",
+        "severity": 0,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 2,
+        "event_id": "window_002",
+        "corruption": "clean",
+        "severity": 0,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 3,
+        "event_id": "window_003",
+        "corruption": "clean",
+        "severity": 0,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 4,
+        "event_id": "window_004",
+        "corruption": "clean",
+        "severity": 0,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 5,
+        "event_id": "window_005",
+        "corruption": "clean",
+        "severity": 0,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 6,
+        "event_id": "window_006",
+        "corruption": "clean",
+        "severity": 0,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 7,
+        "event_id": "window_007",
+        "corruption": "clean",
+        "severity": 0,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 8,
+        "event_id": "window_008",
+        "corruption": "clean",
+        "severity": 0,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 9,
+        "event_id": "window_009",
+        "corruption": "clean",
+        "severity": 0,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 10,
+        "event_id": "window_010",
+        "corruption": "clean",
+        "severity": 0,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 11,
+        "event_id": "window_011",
+        "corruption": "clean",
+        "severity": 0,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 12,
+        "event_id": "window_012",
+        "corruption": "clean",
+        "severity": 0,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      }
+    ],
+    "recurring": [
+      {
+        "batch_id": 1,
+        "event_id": "window_001",
+        "corruption": "clean",
+        "severity": 0,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 2,
+        "event_id": "window_002",
+        "corruption": "blur",
+        "severity": 2,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 3,
+        "event_id": "window_003",
+        "corruption": "blur",
+        "severity": 2,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 4,
+        "event_id": "window_004",
+        "corruption": "clean",
+        "severity": 0,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 5,
+        "event_id": "window_005",
+        "corruption": "brightness",
+        "severity": 3,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 6,
+        "event_id": "window_006",
+        "corruption": "brightness",
+        "severity": 3,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 7,
+        "event_id": "window_007",
+        "corruption": "clean",
+        "severity": 0,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 8,
+        "event_id": "window_008",
+        "corruption": "gaussian_noise",
+        "severity": 2,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 9,
+        "event_id": "window_009",
+        "corruption": "gaussian_noise",
+        "severity": 2,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 10,
+        "event_id": "window_010",
+        "corruption": "clean",
+        "severity": 0,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 11,
+        "event_id": "window_011",
+        "corruption": "blur",
+        "severity": 2,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      },
+      {
+        "batch_id": 12,
+        "event_id": "window_012",
+        "corruption": "blur",
+        "severity": 2,
+        "mix_high_fraction": null,
+        "scheduled_attempt": true
+      }
+    ]
+  },
+  "policies": [
+    "no_gate",
+    "local_gate",
+    "initial_reference_gate",
+    "frozen_model"
+  ],
+  "prior_pilot_sha256": "a109c2440ddfb8edbde2c7ccb6494c3e3495cde5e05fd214fbc92d2bce2d6d6a",
+  "sensitivity_sha256": "9947f3b1a0abbf7d67d33f680618052a9a5926255be958837132cdf7faebc307",
+  "sensitivity_report_sha256": "068862bf583feff852a7c1f41fc02266f86bc7d4a7e442a098f7607ac4fa9672",
+  "thresholds": {
+    "clean_tolerance": 0.01,
+    "min_shift_gain": 0.01,
+    "macro_f1_tolerance": 0.01
+  },
+  "training": {
+    "epochs": 2,
+    "lr": 1e-05,
+    "batch_size": 64,
+    "weight_decay": 0.01,
+    "clip_norm": 1.0,
+    "optimizer": "AdamW_fresh_each_attempt",
+    "loss": "unweighted_cross_entropy",
+    "scheduler": null,
+    "amp": "fp16",
+    "historical_replay": false,
+    "label_delay_batches": 0,
+    "label_budget": "all current-window labels",
+    "scheduled_attempts": "every window"
+  },
+  "gate_role": "gate_val",
+  "diagnostic_role": "initial_val_used_for_checkpoint_selection",
+  "evaluation_seed_rule": "fixed per condition; paired across policies",
+  "versions": {
+    "python": "3.12.8",
+    "torch": "2.5.1+cu121",
+    "timm": "1.0.31",
+    "numpy": "2.5.4",
+    "pandas": "3.1.2",
+    "pillow": "13.0.0",
+    "sklearn": "1.9.1",
+    "device": "NVIDIA GeForce RTX 4050 Laptop GPU"
+  },
+  "modules": {
+    "retraining.py": "4f864aeb0e00eed5b578032aa106a183d2abb5574e9f5c98e652ae238cec4158",
+    "model_registry.py": "d0bcab903b85b32248e40faffdc724c491a1a5eb4872d66c7390b4fcd0b5cced",
+    "experiment_state.py": "fb7f9f91b87eb6de0ab3a69f3dc9c05bfb24ab3c00b5c8ec5f5b11ec68c848f9",
+    "experiment_logger.py": "96d597fb7b13ecd3231f5e81a2dd180a65df4caafb8e6433d7d95f87eb8fd059",
+    "evaluation.py": "39191c63e7a2d4b2a08126b8315703789a3626acb1b2994163e3c4179c250584",
+    "model_factory.py": "990482bf7fb1fb2ec83536fa70f66efe2499d0f3f244a6d93e2a5876d1a52a69",
+    "experiment_runner.py": "b0f280bd69ec2ad9a3d83f2b74a42bb58157c15cca477f7c1d5a79be495c0f01",
+    "corruptions.py": "9c702d7d7f91945c12a730eeffff73a47f6b902bdeaad53f13dd3d3605459612",
+    "drift_scenarios.py": "70b91b6528c486cc742adb3ed885b26b6583a9f3fe61da655d95d2cd4b84ba3b",
+    "validation_gates.py": "f1b96a1f3eeff57745ce0209ea9f78873950a06ad50ba3cab9dc79a5e3e2262b",
+    "corruption_calibration.py": "fe14abd5364a3a28c642b7d2b5d82d7167e9e9a71f41b867e399bbbcfd281fcd",
+    "controlled_pilot.py": "86c6ffe8ac249e6271b068c9c2e75130eee7da62c1ff68224cd9aca252c41d0e",
+    "retraining_sensitivity.py": "dcdc1bbec86b0a7596e954f6e8dfbc7bba0690a107f518946fff74a5a7fd7fe5",
+    "controlled_pilot_v2.py": "87deebe808c7b3baa10210921d6d945b5083a0d1219f1dd1e877fbe72ff7bf5d"
+  }
+}

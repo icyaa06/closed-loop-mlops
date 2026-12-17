@@ -1,0 +1,394 @@
+{
+  "abrupt": [
+    {
+      "batch_id": 1,
+      "event_id": "window_001",
+      "corruption": "clean",
+      "severity": 0,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 2,
+      "event_id": "window_002",
+      "corruption": "clean",
+      "severity": 0,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 3,
+      "event_id": "window_003",
+      "corruption": "clean",
+      "severity": 0,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 4,
+      "event_id": "window_004",
+      "corruption": "blur",
+      "severity": 2,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 5,
+      "event_id": "window_005",
+      "corruption": "blur",
+      "severity": 2,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 6,
+      "event_id": "window_006",
+      "corruption": "blur",
+      "severity": 2,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 7,
+      "event_id": "window_007",
+      "corruption": "blur",
+      "severity": 2,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 8,
+      "event_id": "window_008",
+      "corruption": "blur",
+      "severity": 2,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 9,
+      "event_id": "window_009",
+      "corruption": "blur",
+      "severity": 2,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 10,
+      "event_id": "window_010",
+      "corruption": "blur",
+      "severity": 2,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 11,
+      "event_id": "window_011",
+      "corruption": "blur",
+      "severity": 2,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 12,
+      "event_id": "window_012",
+      "corruption": "blur",
+      "severity": 2,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    }
+  ],
+  "gradual": [
+    {
+      "batch_id": 1,
+      "event_id": "window_001",
+      "corruption": "clean",
+      "severity": 0,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 2,
+      "event_id": "window_002",
+      "corruption": "clean",
+      "severity": 0,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 3,
+      "event_id": "window_003",
+      "corruption": "clean",
+      "severity": 0,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 4,
+      "event_id": "window_004",
+      "corruption": "blur",
+      "severity": 2,
+      "mix_high_fraction": 0.0,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 5,
+      "event_id": "window_005",
+      "corruption": "blur",
+      "severity": 2,
+      "mix_high_fraction": 0.125,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 6,
+      "event_id": "window_006",
+      "corruption": "blur",
+      "severity": 2,
+      "mix_high_fraction": 0.25,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 7,
+      "event_id": "window_007",
+      "corruption": "blur",
+      "severity": 2,
+      "mix_high_fraction": 0.375,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 8,
+      "event_id": "window_008",
+      "corruption": "blur",
+      "severity": 2,
+      "mix_high_fraction": 0.5,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 9,
+      "event_id": "window_009",
+      "corruption": "blur",
+      "severity": 2,
+      "mix_high_fraction": 0.625,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 10,
+      "event_id": "window_010",
+      "corruption": "blur",
+      "severity": 2,
+      "mix_high_fraction": 0.75,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 11,
+      "event_id": "window_011",
+      "corruption": "blur",
+      "severity": 2,
+      "mix_high_fraction": 0.875,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 12,
+      "event_id": "window_012",
+      "corruption": "blur",
+      "severity": 2,
+      "mix_high_fraction": 1.0,
+      "scheduled_attempt": true
+    }
+  ],
+  "no_drift": [
+    {
+      "batch_id": 1,
+      "event_id": "window_001",
+      "corruption": "clean",
+      "severity": 0,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 2,
+      "event_id": "window_002",
+      "corruption": "clean",
+      "severity": 0,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 3,
+      "event_id": "window_003",
+      "corruption": "clean",
+      "severity": 0,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 4,
+      "event_id": "window_004",
+      "corruption": "clean",
+      "severity": 0,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 5,
+      "event_id": "window_005",
+      "corruption": "clean",
+      "severity": 0,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 6,
+      "event_id": "window_006",
+      "corruption": "clean",
+      "severity": 0,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 7,
+      "event_id": "window_007",
+      "corruption": "clean",
+      "severity": 0,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 8,
+      "event_id": "window_008",
+      "corruption": "clean",
+      "severity": 0,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 9,
+      "event_id": "window_009",
+      "corruption": "clean",
+      "severity": 0,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 10,
+      "event_id": "window_010",
+      "corruption": "clean",
+      "severity": 0,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 11,
+      "event_id": "window_011",
+      "corruption": "clean",
+      "severity": 0,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 12,
+      "event_id": "window_012",
+      "corruption": "clean",
+      "severity": 0,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    }
+  ],
+  "recurring": [
+    {
+      "batch_id": 1,
+      "event_id": "window_001",
+      "corruption": "clean",
+      "severity": 0,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 2,
+      "event_id": "window_002",
+      "corruption": "blur",
+      "severity": 2,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 3,
+      "event_id": "window_003",
+      "corruption": "blur",
+      "severity": 2,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 4,
+      "event_id": "window_004",
+      "corruption": "clean",
+      "severity": 0,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 5,
+      "event_id": "window_005",
+      "corruption": "brightness",
+      "severity": 3,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 6,
+      "event_id": "window_006",
+      "corruption": "brightness",
+      "severity": 3,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 7,
+      "event_id": "window_007",
+      "corruption": "clean",
+      "severity": 0,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 8,
+      "event_id": "window_008",
+      "corruption": "gaussian_noise",
+      "severity": 2,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 9,
+      "event_id": "window_009",
+      "corruption": "gaussian_noise",
+      "severity": 2,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 10,
+      "event_id": "window_010",
+      "corruption": "clean",
+      "severity": 0,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 11,
+      "event_id": "window_011",
+      "corruption": "blur",
+      "severity": 2,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    },
+    {
+      "batch_id": 12,
+      "event_id": "window_012",
+      "corruption": "blur",
+      "severity": 2,
+      "mix_high_fraction": null,
+      "scheduled_attempt": true
+    }
+  ]
+}

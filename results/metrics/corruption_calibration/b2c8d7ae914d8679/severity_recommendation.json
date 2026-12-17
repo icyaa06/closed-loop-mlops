@@ -1,0 +1,97 @@
+{
+  "rule": {
+    "target_drop_pp": 15.0,
+    "min_drop_pp": 5.0,
+    "max_drop_pp": 25.0,
+    "max_macro_drop_pp": 30.0,
+    "max_training_severity": 3
+  },
+  "training_corruptions": {
+    "blur": {
+      "recommended_severity": 2,
+      "safe_cap": 2,
+      "levels": [
+        {
+          "severity": 1,
+          "accuracy_drop_pp": 0.8928571428571508,
+          "macro_f1_drop_pp": 1.3948131761230664,
+          "within_upper_limits": true,
+          "eligible": false
+        },
+        {
+          "severity": 2,
+          "accuracy_drop_pp": 8.392857142857146,
+          "macro_f1_drop_pp": 10.207112781484762,
+          "within_upper_limits": true,
+          "eligible": true
+        },
+        {
+          "severity": 3,
+          "accuracy_drop_pp": 33.214285714285715,
+          "macro_f1_drop_pp": 37.060988710818336,
+          "within_upper_limits": false,
+          "eligible": false
+        }
+      ],
+      "status": "proposed"
+    },
+    "brightness": {
+      "recommended_severity": 3,
+      "safe_cap": 3,
+      "levels": [
+        {
+          "severity": 1,
+          "accuracy_drop_pp": 0.7738095238095322,
+          "macro_f1_drop_pp": 1.0028957498289137,
+          "within_upper_limits": true,
+          "eligible": false
+        },
+        {
+          "severity": 2,
+          "accuracy_drop_pp": 3.035714285714286,
+          "macro_f1_drop_pp": 2.988223141644264,
+          "within_upper_limits": true,
+          "eligible": false
+        },
+        {
+          "severity": 3,
+          "accuracy_drop_pp": 5.476190476190479,
+          "macro_f1_drop_pp": 5.507224248821707,
+          "within_upper_limits": true,
+          "eligible": true
+        }
+      ],
+      "status": "proposed"
+    },
+    "gaussian_noise": {
+      "recommended_severity": 2,
+      "safe_cap": 2,
+      "levels": [
+        {
+          "severity": 1,
+          "accuracy_drop_pp": 5.119047619047623,
+          "macro_f1_drop_pp": 4.833295593002507,
+          "within_upper_limits": true,
+          "eligible": true
+        },
+        {
+          "severity": 2,
+          "accuracy_drop_pp": 15.000000000000002,
+          "macro_f1_drop_pp": 16.082938243322744,
+          "within_upper_limits": true,
+          "eligible": true
+        },
+        {
+          "severity": 3,
+          "accuracy_drop_pp": 26.01190476190477,
+          "macro_f1_drop_pp": 26.51610240861212,
+          "within_upper_limits": false,
+          "eligible": false
+        }
+      ],
+      "status": "proposed"
+    }
+  },
+  "proposal_available": true,
+  "status": "draft_requires_visual_review_and_agreement"
+}

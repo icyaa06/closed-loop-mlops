@@ -1,0 +1,32 @@
+{
+  "identity_sha256": "fc9aec90cbb3de803da1c70236aef1b4fcb4c1e1c22887bc7e853cde37a8e729",
+  "checkpoint_sha256": "8b0a0568464271c3c1d15209e057b178e86aa175261b8ca062924459c09f52f3",
+  "metrics": {
+    "loss": 0.3004471774502988,
+    "accuracy": 0.9267399267399268,
+    "macro_f1": 0.8543383674953738,
+    "balanced_accuracy": 0.8679328165374677,
+    "images": 2730,
+    "validation_seconds": 19.58917890000157
+  },
+  "preprocessing": {
+    "native_input_size": [
+      3,
+      224,
+      224
+    ],
+    "native_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "native_std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "native_interpolation": "bicubic",
+    "native_crop_pct": 0.9,
+    "project_resize": "direct_square_no_crop"
+  }
+}

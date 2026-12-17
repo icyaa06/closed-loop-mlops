@@ -1,0 +1,7 @@
+{
+  "status": "complete",
+  "trajectories": 96,
+  "observations": 4608,
+  "full_matrix_complete": true,
+  "cycles_sha256": "acecabd9af0401b0c559ddaef3b701f9e3f6be81482a87bf94c97d2601c22fa1"
+}

@@ -1,0 +1,346 @@
+{
+  "abrupt": [
+    {
+      "batch_id": 1,
+      "corruption": "clean",
+      "event_id": "window_001",
+      "scheduled_attempt": true,
+      "severity": 0
+    },
+    {
+      "batch_id": 2,
+      "corruption": "clean",
+      "event_id": "window_002",
+      "scheduled_attempt": true,
+      "severity": 0
+    },
+    {
+      "batch_id": 3,
+      "corruption": "clean",
+      "event_id": "window_003",
+      "scheduled_attempt": true,
+      "severity": 0
+    },
+    {
+      "batch_id": 4,
+      "corruption": "blur",
+      "event_id": "window_004",
+      "scheduled_attempt": true,
+      "severity": 3
+    },
+    {
+      "batch_id": 5,
+      "corruption": "blur",
+      "event_id": "window_005",
+      "scheduled_attempt": true,
+      "severity": 3
+    },
+    {
+      "batch_id": 6,
+      "corruption": "blur",
+      "event_id": "window_006",
+      "scheduled_attempt": true,
+      "severity": 3
+    },
+    {
+      "batch_id": 7,
+      "corruption": "blur",
+      "event_id": "window_007",
+      "scheduled_attempt": true,
+      "severity": 3
+    },
+    {
+      "batch_id": 8,
+      "corruption": "blur",
+      "event_id": "window_008",
+      "scheduled_attempt": true,
+      "severity": 3
+    },
+    {
+      "batch_id": 9,
+      "corruption": "blur",
+      "event_id": "window_009",
+      "scheduled_attempt": true,
+      "severity": 3
+    },
+    {
+      "batch_id": 10,
+      "corruption": "blur",
+      "event_id": "window_010",
+      "scheduled_attempt": true,
+      "severity": 3
+    },
+    {
+      "batch_id": 11,
+      "corruption": "blur",
+      "event_id": "window_011",
+      "scheduled_attempt": true,
+      "severity": 3
+    },
+    {
+      "batch_id": 12,
+      "corruption": "blur",
+      "event_id": "window_012",
+      "scheduled_attempt": true,
+      "severity": 3
+    }
+  ],
+  "gradual": [
+    {
+      "batch_id": 1,
+      "corruption": "clean",
+      "event_id": "window_001",
+      "scheduled_attempt": true,
+      "severity": 0
+    },
+    {
+      "batch_id": 2,
+      "corruption": "clean",
+      "event_id": "window_002",
+      "scheduled_attempt": true,
+      "severity": 0
+    },
+    {
+      "batch_id": 3,
+      "corruption": "clean",
+      "event_id": "window_003",
+      "scheduled_attempt": true,
+      "severity": 0
+    },
+    {
+      "batch_id": 4,
+      "corruption": "blur",
+      "event_id": "window_004",
+      "scheduled_attempt": true,
+      "severity": 1
+    },
+    {
+      "batch_id": 5,
+      "corruption": "blur",
+      "event_id": "window_005",
+      "scheduled_attempt": true,
+      "severity": 1
+    },
+    {
+      "batch_id": 6,
+      "corruption": "blur",
+      "event_id": "window_006",
+      "scheduled_attempt": true,
+      "severity": 2
+    },
+    {
+      "batch_id": 7,
+      "corruption": "blur",
+      "event_id": "window_007",
+      "scheduled_attempt": true,
+      "severity": 2
+    },
+    {
+      "batch_id": 8,
+      "corruption": "blur",
+      "event_id": "window_008",
+      "scheduled_attempt": true,
+      "severity": 3
+    },
+    {
+      "batch_id": 9,
+      "corruption": "blur",
+      "event_id": "window_009",
+      "scheduled_attempt": true,
+      "severity": 3
+    },
+    {
+      "batch_id": 10,
+      "corruption": "blur",
+      "event_id": "window_010",
+      "scheduled_attempt": true,
+      "severity": 4
+    },
+    {
+      "batch_id": 11,
+      "corruption": "blur",
+      "event_id": "window_011",
+      "scheduled_attempt": true,
+      "severity": 4
+    },
+    {
+      "batch_id": 12,
+      "corruption": "blur",
+      "event_id": "window_012",
+      "scheduled_attempt": true,
+      "severity": 5
+    }
+  ],
+  "no_drift": [
+    {
+      "batch_id": 1,
+      "corruption": "clean",
+      "event_id": "window_001",
+      "scheduled_attempt": true,
+      "severity": 0
+    },
+    {
+      "batch_id": 2,
+      "corruption": "clean",
+      "event_id": "window_002",
+      "scheduled_attempt": true,
+      "severity": 0
+    },
+    {
+      "batch_id": 3,
+      "corruption": "clean",
+      "event_id": "window_003",
+      "scheduled_attempt": true,
+      "severity": 0
+    },
+    {
+      "batch_id": 4,
+      "corruption": "clean",
+      "event_id": "window_004",
+      "scheduled_attempt": true,
+      "severity": 0
+    },
+    {
+      "batch_id": 5,
+      "corruption": "clean",
+      "event_id": "window_005",
+      "scheduled_attempt": true,
+      "severity": 0
+    },
+    {
+      "batch_id": 6,
+      "corruption": "clean",
+      "event_id": "window_006",
+      "scheduled_attempt": true,
+      "severity": 0
+    },
+    {
+      "batch_id": 7,
+      "corruption": "clean",
+      "event_id": "window_007",
+      "scheduled_attempt": true,
+      "severity": 0
+    },
+    {
+      "batch_id": 8,
+      "corruption": "clean",
+      "event_id": "window_008",
+      "scheduled_attempt": true,
+      "severity": 0
+    },
+    {
+      "batch_id": 9,
+      "corruption": "clean",
+      "event_id": "window_009",
+      "scheduled_attempt": true,
+      "severity": 0
+    },
+    {
+      "batch_id": 10,
+      "corruption": "clean",
+      "event_id": "window_010",
+      "scheduled_attempt": true,
+      "severity": 0
+    },
+    {
+      "batch_id": 11,
+      "corruption": "clean",
+      "event_id": "window_011",
+      "scheduled_attempt": true,
+      "severity": 0
+    },
+    {
+      "batch_id": 12,
+      "corruption": "clean",
+      "event_id": "window_012",
+      "scheduled_attempt": true,
+      "severity": 0
+    }
+  ],
+  "recurring": [
+    {
+      "batch_id": 1,
+      "corruption": "clean",
+      "event_id": "window_001",
+      "scheduled_attempt": true,
+      "severity": 0
+    },
+    {
+      "batch_id": 2,
+      "corruption": "blur",
+      "event_id": "window_002",
+      "scheduled_attempt": true,
+      "severity": 3
+    },
+    {
+      "batch_id": 3,
+      "corruption": "blur",
+      "event_id": "window_003",
+      "scheduled_attempt": true,
+      "severity": 3
+    },
+    {
+      "batch_id": 4,
+      "corruption": "clean",
+      "event_id": "window_004",
+      "scheduled_attempt": true,
+      "severity": 0
+    },
+    {
+      "batch_id": 5,
+      "corruption": "brightness",
+      "event_id": "window_005",
+      "scheduled_attempt": true,
+      "severity": 3
+    },
+    {
+      "batch_id": 6,
+      "corruption": "brightness",
+      "event_id": "window_006",
+      "scheduled_attempt": true,
+      "severity": 3
+    },
+    {
+      "batch_id": 7,
+      "corruption": "clean",
+      "event_id": "window_007",
+      "scheduled_attempt": true,
+      "severity": 0
+    },
+    {
+      "batch_id": 8,
+      "corruption": "gaussian_noise",
+      "event_id": "window_008",
+      "scheduled_attempt": true,
+      "severity": 3
+    },
+    {
+      "batch_id": 9,
+      "corruption": "gaussian_noise",
+      "event_id": "window_009",
+      "scheduled_attempt": true,
+      "severity": 3
+    },
+    {
+      "batch_id": 10,
+      "corruption": "clean",
+      "event_id": "window_010",
+      "scheduled_attempt": true,
+      "severity": 0
+    },
+    {
+      "batch_id": 11,
+      "corruption": "blur",
+      "event_id": "window_011",
+      "scheduled_attempt": true,
+      "severity": 3
+    },
+    {
+      "batch_id": 12,
+      "corruption": "blur",
+      "event_id": "window_012",
+      "scheduled_attempt": true,
+      "severity": 3
+    }
+  ]
+}

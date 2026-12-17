@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "dataset": "GTSRB",
+  "classes": 43,
+  "official_test_images": 12630,
+  "obsolete_preparation_tables_excluded": 4,
+  "canonical_notebooks": 23,
+  "setup_summary_executed": true,
+  "model_training_or_inference_performed": false
+}

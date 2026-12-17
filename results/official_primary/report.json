@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "scope": "Primary clean/current-condition evaluation only; secondary held-out evaluation continues",
+  "protocol_sha256": "655f88bd48c6f6a52b004e6de2ab1c773c2e29fed20f444fcb42768a41a9ce50",
+  "logical_observations": 1440,
+  "unique_prediction_cases": 279,
+  "observations_sha256": "6659efdcd117ae3f0ef2b624661ef9958beeb33c1e2bec876477aa4f59a34f2c",
+  "official_test_evaluated": true
+}

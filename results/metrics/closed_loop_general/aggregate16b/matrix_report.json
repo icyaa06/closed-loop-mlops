@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "scope": "Post-hoc development interaction diagnostic; not primary or official test",
+  "official_test_evaluated": false,
+  "new_trajectories": 3,
+  "reused_trajectories": 9,
+  "new_observations": 108,
+  "runs": [
+    {
+      "case": "stress_lr1e4",
+      "seed": 7,
+      "out": "results\\metrics\\closed_loop_v1\\15f596b2efc08ce63cc7b420"
+    },
+    {
+      "case": "stress_lr1e4",
+      "seed": 17,
+      "out": "results\\metrics\\closed_loop_v1\\729bf6b86f3c89cb0d760558"
+    },
+    {
+      "case": "stress_lr1e4",
+      "seed": 27,
+      "out": "results\\metrics\\closed_loop_v1\\8d5201ab2a854f94b58559bf"
+    },
+    {
+      "case": "baseline_scheduled",
+      "seed": 7,
+      "out": "results\\metrics\\closed_loop_v1\\fe7e6516620d8ca3fa976bb7"
+    },
+    {
+      "case": "baseline_scheduled",
+      "seed": 17,
+      "out": "results\\metrics\\closed_loop_v1\\54f45b118c117290ba525191"
+    },
+    {
+      "case": "baseline_scheduled",
+      "seed": 27,
+      "out": "results\\metrics\\closed_loop_v1\\759c83e8946295e713894cb3"
+    },
+    {
+      "case": "gamma0",
+      "seed": 7,
+      "out": "results\\metrics\\closed_loop_v1\\a9b3f3d5cedb1fc3ac18da65",
+      "controls_reused_from": "results\\metrics\\closed_loop_v1\\fe7e6516620d8ca3fa976bb7"
+    },
+    {
+      "case": "gamma0",
+      "seed": 17,
+      "out": "results\\metrics\\closed_loop_v1\\31a919a886f892b0d2793bcb",
+      "controls_reused_from": "results\\metrics\\closed_loop_v1\\54f45b118c117290ba525191"
+    },
+    {
+      "case": "gamma0",
+      "seed": 27,
+      "out": "results\\metrics\\closed_loop_v1\\191b285cb858585b9b34c510",
+      "controls_reused_from": "results\\metrics\\closed_loop_v1\\759c83e8946295e713894cb3"
+    },
+    {
+      "case": "stress_gamma0_lr1e4",
+      "seed": 7,
+      "out": "results\\metrics\\closed_loop_v1\\211f476493cefad5db866ff8"
+    },
+    {
+      "case": "stress_gamma0_lr1e4",
+      "seed": 17,
+      "out": "results\\metrics\\closed_loop_v1\\3fc1dc5230054906b161c6c0"
+    },
+    {
+      "case": "stress_gamma0_lr1e4",
+      "seed": 27,
+      "out": "results\\metrics\\closed_loop_v1\\2d480503a37cdde9b5c8b05a"
+    }
+  ],
+  "plan_sha256": "35a7e052599e42299d5da8b15f2885e87ca311910a42d82865979ed589e7e24f",
+  "all_new_gate_sequences_equal": true,
+  "files": {
+    "gate_comparison_diagnosis.json": "48e6f0729676372cec547ac7a99af502a2f1f6aeeda8fb47027e3a9de17d7caa",
+    "gate_comparison_steps.csv": "3e7bec59e3d796192607ee0f13782c549ea7e1e994ce67c302e4c11bc6bbfe4c",
+    "interaction_cycles.csv": "b449c5bf26c63a70a6ddee53790c82aab42e4ebe8d1392249c0700fe1e829d0d"
+  }
+}

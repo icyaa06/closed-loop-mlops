@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "run_id": "9f05b8565ebd41700c3cb221",
+  "protocol_sha256": "9f05b8565ebd41700c3cb2214b828a2c713894a008c30e2d4f7e57aedaebbfb0",
+  "observations": 36,
+  "attempts": 24,
+  "official_test_evaluated": false,
+  "cycles_sha256": "372c95fbf2239c5968cb55c05246a6fa54f342a3045afce9132a082ec6aec93a"
+}

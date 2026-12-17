@@ -1,0 +1,27 @@
+{
+  "status": "complete",
+  "run_id": "e610ebf5875c7a08dfb2adb2",
+  "initial_training_seed": 7,
+  "stream_seed": 27,
+  "scenario": "recurring",
+  "reused_nb09": false,
+  "tuning_exposed": false,
+  "identity_sha256": "e610ebf5875c7a08dfb2adb2a0d3b1d0b4f99bd670ac2fe4ed11283585a840a4",
+  "protocol_sha256": "01ebb4b8be11892fbe2eb1dca9991f552cf6a6046411682a4750fd0ca6c01910",
+  "source_directory": "results/metrics/conference_controlled_v1/e610ebf5875c7a08dfb2adb2",
+  "source_config_sha256": "24646f0a6e6692ec1a708a99d48db7cf3fd02a69c51c34c31cfba466fdfaa467",
+  "attempts": 36,
+  "observations": 48,
+  "frozen_observations": 12,
+  "gate_decision_divergence_windows": 0,
+  "gate_weight_divergence_windows": 0,
+  "official_test_evaluated": false,
+  "files": {
+    "cycle_diagnostics.csv": "e45ab63d9b8ff541e39997c1f6915823fdcbf1d680fad6d8b518a7fecdfd75de",
+    "strategy_summary.csv": "27e9947e6ff4369f6d2c54c4ce6c321aa4a1dfaff98c66059dfb728b298f4282",
+    "per_class_diagnostics.csv": "1515bc74db87919689716e6a3657075eead81c485e88c95576df4975371573dc",
+    "gate_decision_diagnostics.csv": "a356126335dd2c67038f148245aa2e7b1a22eff1f5383d4e12eaa25c76b116aa",
+    "gate_rejection_summary.csv": "bfcad2e9509d5a71a64b05485f933171a30d55e9a4447e08f390c7654a2830b9",
+    "class_exposure_diagnostics.csv": "ff832c06ba4f8bbf4eef4aee68e71db05c48ed808c61b5cc535b21183814ed04"
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "status": "complete",
+  "runs": [
+    {
+      "case": "stress_lr1e4",
+      "seed": 7,
+      "out": "results\\metrics\\closed_loop_v1\\15f596b2efc08ce63cc7b420"
+    },
+    {
+      "case": "stress_lr1e4",
+      "seed": 17,
+      "out": "results\\metrics\\closed_loop_v1\\729bf6b86f3c89cb0d760558"
+    },
+    {
+      "case": "stress_lr1e4",
+      "seed": 27,
+      "out": "results\\metrics\\closed_loop_v1\\8d5201ab2a854f94b58559bf"
+    },
+    {
+      "case": "baseline_scheduled",
+      "seed": 7,
+      "out": "results\\metrics\\closed_loop_v1\\fe7e6516620d8ca3fa976bb7"
+    },
+    {
+      "case": "baseline_triggered",
+      "seed": 7,
+      "out": "results\\metrics\\closed_loop_v1\\d1aab3dd5b8c52397ef5506e"
+    },
+    {
+      "case": "baseline_scheduled",
+      "seed": 17,
+      "out": "results\\metrics\\closed_loop_v1\\54f45b118c117290ba525191"
+    },
+    {
+      "case": "baseline_triggered",
+      "seed": 17,
+      "out": "results\\metrics\\closed_loop_v1\\3b82b96575bb781814396cf9"
+    },
+    {
+      "case": "baseline_scheduled",
+      "seed": 27,
+      "out": "results\\metrics\\closed_loop_v1\\759c83e8946295e713894cb3"
+    },
+    {
+      "case": "baseline_triggered",
+      "seed": 27,
+      "out": "results\\metrics\\closed_loop_v1\\d3d1b6217cd8b844e2c45d71"
+    },
+    {
+      "case": "delta005",
+      "seed": 7,
+      "out": "results\\metrics\\closed_loop_v1\\63f3300d56200e4d47f27e74",
+      "controls_reused_from": "results\\metrics\\closed_loop_v1\\fe7e6516620d8ca3fa976bb7"
+    },
+    {
+      "case": "delta005",
+      "seed": 17,
+      "out": "results\\metrics\\closed_loop_v1\\9e4f219da05c517a19a37038",
+      "controls_reused_from": "results\\metrics\\closed_loop_v1\\54f45b118c117290ba525191"
+    },
+    {
+      "case": "delta005",
+      "seed": 27,
+      "out": "results\\metrics\\closed_loop_v1\\c7e1beb6112fb4a89ae80bfe",
+      "controls_reused_from": "results\\metrics\\closed_loop_v1\\759c83e8946295e713894cb3"
+    },
+    {
+      "case": "delta02",
+      "seed": 7,
+      "out": "results\\metrics\\closed_loop_v1\\19f22cab5fae31e6e9916a7f",
+      "controls_reused_from": "results\\metrics\\closed_loop_v1\\fe7e6516620d8ca3fa976bb7"
+    },
+    {
+      "case": "delta02",
+      "seed": 17,
+      "out": "results\\metrics\\closed_loop_v1\\33bf4bb983d6af40bb22323c",
+      "controls_reused_from": "results\\metrics\\closed_loop_v1\\54f45b118c117290ba525191"
+    },
+    {
+      "case": "delta02",
+      "seed": 27,
+      "out": "results\\metrics\\closed_loop_v1\\d11cece1434d344d69d1295f",
+      "controls_reused_from": "results\\metrics\\closed_loop_v1\\759c83e8946295e713894cb3"
+    },
+    {
+      "case": "gamma0",
+      "seed": 7,
+      "out": "results\\metrics\\closed_loop_v1\\a9b3f3d5cedb1fc3ac18da65",
+      "controls_reused_from": "results\\metrics\\closed_loop_v1\\fe7e6516620d8ca3fa976bb7"
+    },
+    {
+      "case": "gamma0",
+      "seed": 17,
+      "out": "results\\metrics\\closed_loop_v1\\31a919a886f892b0d2793bcb",
+      "controls_reused_from": "results\\metrics\\closed_loop_v1\\54f45b118c117290ba525191"
+    },
+    {
+      "case": "gamma0",
+      "seed": 27,
+      "out": "results\\metrics\\closed_loop_v1\\191b285cb858585b9b34c510",
+      "controls_reused_from": "results\\metrics\\closed_loop_v1\\759c83e8946295e713894cb3"
+    },
+    {
+      "case": "gamma005",
+      "seed": 7,
+      "out": "results\\metrics\\closed_loop_v1\\9f05b8565ebd41700c3cb221",
+      "controls_reused_from": "results\\metrics\\closed_loop_v1\\fe7e6516620d8ca3fa976bb7"
+    },
+    {
+      "case": "gamma005",
+      "seed": 17,
+      "out": "results\\metrics\\closed_loop_v1\\53321ea4f099f8b2dcddd535",
+      "controls_reused_from": "results\\metrics\\closed_loop_v1\\54f45b118c117290ba525191"
+    },
+    {
+      "case": "gamma005",
+      "seed": 27,
+      "out": "results\\metrics\\closed_loop_v1\\6ce48b8703ffcfa9ac7b881a",
+      "controls_reused_from": "results\\metrics\\closed_loop_v1\\759c83e8946295e713894cb3"
+    },
+    {
+      "case": "gamma02",
+      "seed": 7,
+      "out": "results\\metrics\\closed_loop_v1\\42b58afed011504b600ff5f5",
+      "controls_reused_from": "results\\metrics\\closed_loop_v1\\fe7e6516620d8ca3fa976bb7"
+    },
+    {
+      "case": "gamma02",
+      "seed": 17,
+      "out": "results\\metrics\\closed_loop_v1\\4c3b2dd5cc13383c00a65349",
+      "controls_reused_from": "results\\metrics\\closed_loop_v1\\54f45b118c117290ba525191"
+    },
+    {
+      "case": "gamma02",
+      "seed": 27,
+      "out": "results\\metrics\\closed_loop_v1\\7d9a8071799ddf002c07f307",
+      "controls_reused_from": "results\\metrics\\closed_loop_v1\\759c83e8946295e713894cb3"
+    },
+    {
+      "case": "detector_quantile_0.9",
+      "seed": 7,
+      "out": "results\\metrics\\closed_loop_v1\\ab4feb2acf98364ae18096ea"
+    },
+    {
+      "case": "detector_quantile_0.9",
+      "seed": 17,
+      "out": "results\\metrics\\closed_loop_v1\\a3d0b49820f9b08318cea559"
+    },
+    {
+      "case": "detector_quantile_0.9",
+      "seed": 27,
+      "out": "results\\metrics\\closed_loop_v1\\a2fb91876d4d5ac53141452a"
+    },
+    {
+      "case": "detector_quantile_0.99",
+      "seed": 7,
+      "out": "results\\metrics\\closed_loop_v1\\c0700b5db4a92e51a1a9727c"
+    },
+    {
+      "case": "detector_quantile_0.99",
+      "seed": 17,
+      "out": "results\\metrics\\closed_loop_v1\\7fe4a16c5811adbec89d558a"
+    },
+    {
+      "case": "detector_quantile_0.99",
+      "seed": 27,
+      "out": "results\\metrics\\closed_loop_v1\\284eb59672d932ba86009420"
+    }
+  ],
+  "unique_trajectories": 30,
+  "observations": 1260,
+  "official_test_evaluated": false,
+  "independent_initial_models": 1,
+  "cycles_sha256": "caaf09737cfa49e5f71fd0d48d6188a2683305f8cfa957f0435ec3b181bfb2a4",
+  "gate_diagnosis_files": {
+    "gate_comparison_steps.csv": "b386a0f4b6f1c9ceac9f39d35b10a54c42ae17597a8c05ac605a63306bc405a7",
+    "gate_comparison_diagnosis.json": "8bfecd050cc7bd3868d21d08dfce605a12be5eaacfd6ad4239f9fad3bd1340bf"
+  },
+  "stress_gate_deployments_differ": false
+}
