@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "checked_utc": "2026-12-17T18:30:44.103339+00:00",
+  "bibliographic_entries": 26,
+  "core_references": 20,
+  "doi_registry_records_verified": 17,
+  "comparison_sources": 17,
+  "bibtex_unique_keys_and_balanced_braces": true,
+  "draft_citation_keys_verified": true,
+  "saved_analysis_portable_script_executed": true,
+  "leave_one_joint_seed_rows": 1536,
+  "class_comparisons": 16512,
+  "gate_decision_identity_checked_shared_candidates": 989,
+  "primary_measurement_files_unchanged": true,
+  "training_performed": false,
+  "model_inference_performed": false,
+  "remaining_limits": [
+    "Three coupled seeds",
+    "Incomplete held-out evaluation",
+    "Unknown test-track dependence",
+    "No statistical superiority, equivalence or population guarantee",
+    "No matched PCT/BCWI/ELODI/MPT baseline",
+    "Scopus/WoS indexing quota requires direct confirmation for final manuscript references"
+  ]
+}

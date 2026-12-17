@@ -1,0 +1,48 @@
+{
+  "checked_date": "2026-12-17",
+  "review_type": "targeted nearest-work and reference-chain search; not a systematic review or proof of global priority",
+  "search_channels": [
+    "web search",
+    "publisher/proceedings pages",
+    "author/institution primary pages",
+    "arXiv",
+    "Crossref DOI registry",
+    "pinned architecture repository"
+  ],
+  "representative_executed_queries": [
+    "model updates negative flips backward compatibility 2024 2025 2026",
+    "model update validation baseline safe regression gate",
+    "Backward-Compatible Prediction Updates",
+    "Positive-Congruent Training regression free model updates",
+    "Backward Compatibility During Data Updates by Weight Interpolation",
+    "Reducing Model Update Regression",
+    "TFX Model Validation 2017",
+    "Mitigating Negative Flips via Margin Preserving Training",
+    "ELODI negative flips",
+    "An Empirical Analysis of Backward Compatibility in Machine Learning Systems",
+    "model validation initial model baseline regression gate",
+    "model updates fixed reference regression",
+    "Accounting for Variance in Machine Learning Benchmarks",
+    "The reusable holdout Dwork 2015",
+    "DT4LM differential testing IEEE 2025",
+    "model validation cumulative degradation",
+    "model updates initial model regression gate",
+    "model admission backward compatibility",
+    "model updates immutable baseline",
+    "Evidence-Governed Evolution reference",
+    "model updates approval policies Feng",
+    "approval policies machine learning JMLR",
+    "Bayesian logistic regression for online recalibration authors"
+  ],
+  "selection": "Include direct initial/current approval-policy precedents, prediction-regression methods, model-validation practice, actual architectures and statistical limitations; exclude unrelated federated aggregation and unverified numerical claims. Follow relevant references from BCWI, MPT and online revision.",
+  "selected_sources": 26,
+  "recommended_core_sources": 20,
+  "doi_registry_records": 17,
+  "access_limits": [
+    "Some CVF/OpenReview/AAAI and IEEE landing pages blocked automated access; author PDFs/arXiv and DOI registry used when available.",
+    "DT4LM and three recent preprints compared at abstract level; not presented as full-text replications.",
+    "No direct Scopus/Web of Science search or indexing certification."
+  ],
+  "closest_conceptual_predecessor": "feng2021approval",
+  "duplicate_versions_merged": true
+}

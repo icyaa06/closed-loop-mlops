@@ -1,0 +1,11 @@
+# Related Work — draft for the manuscript
+
+Use the citation keys below with `references.bib`; numbered references in the Word draft must follow their first occurrence. This is a section draft, not a complete paper.
+
+Sequential approval against an initial or the latest approved model has a direct precedent in the Baseline and Reset policies of Feng et al. (`feng2021approval`). Our study revisits this reference choice using deterministic empirical thresholds and a shared adaptation-gain requirement. Production model validation is also established in TFX (`baylor2017tfx`), while TFMA documents both absolute metric floors and baseline-relative change thresholds (`tfma2021validation`).
+
+Backward compatibility concerns more than aggregate accuracy. Bansal et al. (`bansal2019updates`) study its performance tradeoff, and Srivastava et al. (`srivastava2020empirical`) examine regressions under stochasticity and noisy updates. Positive-Congruent Training (`yan2021positive`), ELODI (`zhao2024elodi`) and Margin Preserving Training (`ricci2026margin`) modify training to mitigate negative flips. BCWI (`schumann2024bcwi`) instead interpolates model weights. These interventions differ from accepting or rejecting an already trained candidate. Budgeted per-example prediction updates (`trauble2021prediction`) additionally differ in decision granularity.
+
+The present contribution is an empirical diagnosis of admission decisions under controlled visual shifts. We examine whether changing the clean reference affects deployment when the same gain requirement also applies, and inspect both aggregate and class-wise outcomes. We do not propose the initial-reference principle as new, reproduce the statistical guarantees of earlier approval procedures, or claim superiority over unimplemented compatibility-training methods. Sources of benchmark variation (`bouthillier2021variance`) and adaptive reuse of evaluation data (`dwork2015holdout`) motivate the stated limits of inference.
+
+Primary links and final publication metadata for every citation are provided in [BIBLIOGRAPHY_IEEE.md](BIBLIOGRAPHY_IEEE.md). Controlled image corruptions are described as distribution shifts with fixed task labels; changing label semantics is not simulated. Methods cite `gama2014drift` and `gretton2012mmd` where applicable.

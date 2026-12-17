@@ -1,0 +1,6 @@
+model,shared_candidate_attempts,common_gain_passes,clean_decisions_differ,release_decisions_differ,masked_clean_differences,gain_pass_fraction,different_release_fraction
+all,989,13,16,1,15,0.01314459049544995,0.0010111223458038423
+deit_tiny_patch16_224.fb_in1k,249,1,0,0,0,0.004016064257028112,0.0
+efficientformer_l1.snap_dist_in1k,249,0,0,0,0,0.0,0.0
+mobilevit_xs.cvnets_in1k,242,11,15,1,14,0.045454545454545456,0.004132231404958678
+research_microvitv2_s2,249,1,1,0,1,0.004016064257028112,0.0

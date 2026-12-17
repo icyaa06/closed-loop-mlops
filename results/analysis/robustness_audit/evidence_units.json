@@ -1,0 +1,9 @@
+{
+  "logical_observations": 1440,
+  "unique_prediction_packets": 279,
+  "unique_checkpoint_sha256": 148,
+  "unique_official_images_per_case": 12630,
+  "primary15_joint_training_stream_seeds_per_architecture": 3,
+  "historical14_initial_models": 1,
+  "independent_training_replicates_not_equal_to_trajectories": true
+}

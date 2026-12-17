@@ -4,6 +4,10 @@ Consolidated research notebooks and recorded results for stages00–18, includin
 
 ## Read the results
 
+- [Novelty review and closest work](paper/NOVELTY_REVIEW_RU.md)
+- [Verified bibliography](paper/BIBLIOGRAPHY_IEEE.md)
+- [Saved-result robustness audit](results/analysis/robustness_audit/ROBUSTNESS_AUDIT_RU.md)
+
 - [Paper handoff and writing guide](PAPER_HANDOFF_RU.md)
 
 - [Notebook index](notebooks/index.json)

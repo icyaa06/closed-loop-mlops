@@ -1,0 +1,17 @@
+model,model_label,policy,design_trajectories,joint_seeds,trajectories_with_any_class_recall_drop,mean_classes_lower_recall,worst_observed_class_recall_change_pp,worst_observed_class_f1_change_pp,balanced_recall_change_pp,macro_f1_change_pp
+deit_tiny_patch16_224.fb_in1k,DeiT-Tiny,frozen_model,24,3,0,0,0.0,0.0,0.0,0.0
+deit_tiny_patch16_224.fb_in1k,DeiT-Tiny,initial_reference_gate,24,3,1,0.2916666666666667,-8.888888888888891,-4.811632518175801,0.05725146345933333,0.05048675727294768
+deit_tiny_patch16_224.fb_in1k,DeiT-Tiny,local_gate,24,3,1,0.2916666666666667,-8.888888888888891,-4.811632518175801,0.05725146345933333,0.05048675727294768
+deit_tiny_patch16_224.fb_in1k,DeiT-Tiny,no_gate,24,3,24,12.75,-42.22222222222223,-27.249211866461888,3.244421027961852,2.6202556323906805
+efficientformer_l1.snap_dist_in1k,EfficientFormer-L1,frozen_model,24,3,0,0,0.0,0.0,0.0,0.0
+efficientformer_l1.snap_dist_in1k,EfficientFormer-L1,initial_reference_gate,24,3,0,0,0.0,0.0,0.0,0.0
+efficientformer_l1.snap_dist_in1k,EfficientFormer-L1,local_gate,24,3,0,0,0.0,0.0,0.0,0.0
+efficientformer_l1.snap_dist_in1k,EfficientFormer-L1,no_gate,24,3,24,22.333333333333332,-37.77777777777778,-35.61643835616438,-0.9102431017939109,-1.5889456237704724
+mobilevit_xs.cvnets_in1k,MobileViT-XS,frozen_model,24,3,0,0,0.0,0.0,0.0,0.0
+mobilevit_xs.cvnets_in1k,MobileViT-XS,initial_reference_gate,24,3,10,5.208333333333333,-35.55555555555555,-17.76601776601777,0.5334176198727935,0.3578233898016177
+mobilevit_xs.cvnets_in1k,MobileViT-XS,local_gate,24,3,10,5.291666666666667,-23.33333333333334,-15.66098572086596,0.53021424560753,0.3615624808482626
+mobilevit_xs.cvnets_in1k,MobileViT-XS,no_gate,24,3,24,26.708333333333332,-53.333333333333336,-42.79532283183129,-2.989915370591348,-3.639983843216494
+research_microvitv2_s2,MicroViTv2-S2,frozen_model,24,3,0,0,0.0,0.0,0.0,0.0
+research_microvitv2_s2,MicroViTv2-S2,initial_reference_gate,24,3,1,0.5416666666666666,-14.999999999999996,-17.180205415499533,-0.008671292023583846,-0.03262283634452571
+research_microvitv2_s2,MicroViTv2-S2,local_gate,24,3,1,0.5416666666666666,-14.999999999999996,-17.180205415499533,-0.008671292023583846,-0.03262283634452571
+research_microvitv2_s2,MicroViTv2-S2,no_gate,24,3,24,31.583333333333332,-97.77777777777779,-82.03661327231121,-9.964883767016603,-10.1623647657796

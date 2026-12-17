@@ -1,0 +1,24 @@
+{
+  "input_files": {
+    "terminal_policy_endpoints.csv": "28d09bf01d87c754a8051629d2318df620e244a7208a4523ef3ef4ad0877e5b8",
+    "paired_run_contrasts.csv": "37bed6a9ff0809981a71a355d68113810d221905c3f5f4433b11bacb1e672583",
+    "per_class_terminal_clean.csv": "88f2d1592e61a617a7d8ac8daeccf39ba9e3ca581ac0d01ec9fe5142b339d6fe",
+    "enhancement/paired_gate_decisions.csv": "661f53f0c9b37359206375b48642a70b768bad551e6d70150c1b41a06892919f",
+    "primary_official_observations.csv": "6659efdcd117ae3f0ef2b624661ef9958beeb33c1e2bec876477aa4f59a34f2c"
+  },
+  "output_files": {
+    "architecture_seed_clean_changes.csv": "2010110fe47b97b6b6950441f9d8a7366d3e45c547ae13fe1fba3d144c1c5c23",
+    "audit_summary.json": "ba840eb3b6d6de6e102e5aa48b2745fa9836b630be3f5c90bccd0c6fce324031",
+    "class_regression_summary.csv": "3c08991398dd12f5bebce44d52e23ccf6aafdd540dad0d4bd56133abb89bc082",
+    "class_regressions_per_run.csv": "0bfd44f070c736c404b6eac39912fae73214203265597e6c057b2b0bc66d3efb",
+    "evidence_units.json": "aa47c2bd813ec81416a9a1a6189ed567b71182c9842abe308729afb52adb6c55",
+    "gate_distinguishing_cases.csv": "a134e7fd8463bce8c7032b829a41aefa7f380145cc9ba2fb953d8ce9ac9d185b",
+    "leave_one_joint_seed_out.csv": "3ababf521e5d8dc0a71341899baa698e26c01c809e4dda155f964ae7a68d895f",
+    "primary15_class_changes.csv": "49dc56374480e98f79c335774b56344d3ad7cc7b3a9098471e8b4bae40387a4b",
+    "ROBUSTNESS_AUDIT_RU.md": "2a0183b3663f0a57a5850a659cf8a9c3596d5060b83f1f9b1e5ee7360039ef02",
+    "seed_and_class_sensitivity.png": "86f05d51c11da9ba99c42107ff1685ab6261def267a2fec6482e93e4857f16ca",
+    "seed_and_class_sensitivity.svg": "fe12f9c7649962f74569c6284c794b31fcf2be5dded4e37968005fa6a0a314a1",
+    "worst_class_examples.csv": "7578f4122a8519c4572817f043543fc47aac7db08c85432c892ea95589d1c3a2"
+  },
+  "scope": "posthoc descriptive analyses only; not inferential claims or new trajectories"
+}
